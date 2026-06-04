@@ -1,0 +1,2997 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Thareja, Prachi
+   Swarupa, Sanchari
+   Ahmad, Siraj
+   Jinugu, Manasi Esther
+TI Hydrogel-based inks for extrusion 3D printing: A rheological viewpoint
+SO CURRENT OPINION IN COLLOID & INTERFACE SCIENCE
+VL 77
+AR 101918
+DI 10.1016/j.cocis.2025.101918
+EA APR 2025
+DT Review
+PD JUN 2025
+PY 2025
+AB Extrusion 3D printing has achieved significant progress, emerging as one
+   of the most important 3D printing methods for designing biologically
+   relevant organs or tissue substitutes by bioprinting cell-laden inks.
+   Swollen polymeric networks, or hydrogels, have emerged as the preferred
+   biomaterial for fabricating cell-encapsulated inks appropriate for
+   layer-by-layer extrusion through nozzles. The design aspects of the
+   hydrogels play a crucial role in determining the flow behavior of these
+   inks. The review first overviews the fundamentals of rheological
+   measurements in extrusion-based 3D printing, followed by hydrogel ink
+   design approaches, and their implications on the rheological properties.
+   We also discuss the effect of cell density on rheology and 3D
+   bioprinting outcomes. We identify the existing challenges in the field
+   of extrusion bioprinting and discuss future directions to address them.
+TC 18
+ZS 0
+ZA 0
+ZR 0
+Z8 0
+ZB 3
+Z9 18
+DA 2025-04-27
+UT WOS:001470237900001
+ER
+
+PT J
+AU Chortos, Alex
+TI Extrusion 3D printing of conjugated polymers
+SO JOURNAL OF POLYMER SCIENCE
+VL 60
+IS 3
+SI SI
+BP 486
+EP 503
+DI 10.1002/pol.20210609
+EA OCT 2021
+DT Review
+PD JAN 2 2022
+PY 2022
+AB Conjugated polymers combine electronic charge transport properties with
+   the ability to transport ions, enabling transduction between ionic and
+   electronic currents. Many applications of conjugated polymers, such as
+   biointerfaces, actuators, and energy storage, benefit from 3D
+   structures. Among different methods for 3D fabrication, extrusion-based
+   3D printing is a versatile approach that is compatible with
+   multimaterial fabrication processes. This review summarizes progress in
+   the emerging field of 3D printed conjugated polymers using three
+   extrusion printing processes: direct ink write, meniscus-guided
+   printing, and electrohydrodynamic printing. Ink designs for direct in
+   write are described in depth, including strategies for modifying the
+   rheology and conductivity of the inks.
+ZR 0
+TC 18
+ZB 2
+ZS 0
+Z8 0
+ZA 0
+Z9 19
+DA 2021-10-28
+UT WOS:000708490000001
+ER
+
+PT J
+AU Garcia-Garcia, Ane
+   Perez-Alvarez, Leyre
+   Ruiz-Rubio, Leire
+   Larrea-Sebal, Asier
+   Martin, Cesar
+   Vilas-Vilela, Jose Luis
+TI Extrusion-Based 3D Printing of Photocrosslinkable Chitosan Inks
+SO GELS
+VL 10
+IS 2
+AR 126
+DI 10.3390/gels10020126
+DT Article
+PD FEB 2024
+PY 2024
+AB Photocuring of chitosan has shown great promise in the extrusion-based
+   3D printing of scaffolds for advanced biomedical and tissue engineering
+   applications. However, the poor mechanical stability of methacrylated
+   chitosan photocuring ink restricts its applicability. The inclusion of
+   co-networks by means of simultaneous polycomplex formation is an
+   effective method by which to solve this drawback, but the formed
+   hydrogel inks are not printable. This work aims to develop new
+   photocurable chitosan inks based on the simultaneous photocrosslinking
+   of methacrylated chitosan (CHIMe) with N,N '-methylenebisacrylamide,
+   polyethylene glycol diacrylate, and acrylic acid to be applied in
+   extrusion 3D printing. Interestingly, the polycomplex co-network
+   corresponding to the acrylic-acid-based ink could be successfully
+   printed by the here-presented simultaneous photocuring strategy.
+   Further, the conversion of photocrosslinking was studied via photo-DSC
+   analyses that revealed a clear dependence on the chemical structure of
+   the employed crosslinking agents (from 40 to similar to 100%). In
+   addition, the mechanical and rheological properties of the photocured
+   hydrogels were comparatively studied, as well as the printing quality of
+   the extruded scaffolds. The newly developed chitosan photocurable inks
+   demonstrated extrusion printability (squareness similar to 0.90;
+   uniformity factor similar to 0.95) and tunable mechanical properties
+   (Young modulus 14-1068 Pa) by means of different crosslinking approaches
+   according to the chemical architecture of the reactive molecules
+   employed. This work shows the great potential of photocrosslinkable
+   chitosan inks.
+Z8 0
+ZS 0
+ZA 0
+ZR 0
+TC 11
+ZB 4
+Z9 12
+DA 2024-03-13
+UT WOS:001175245100001
+PM 38391456
+ER
+
+PT J
+AU Wang, Yahao
+   Song, Yongteng
+   Hu, Qingxi
+   Zhang, Haiguang
+TI Dual-Channel Extrusion-Based 3D Printing of a Gradient Hydroxyapatite
+   Hydrogel Scaffold with Spatial Curved Architecture
+SO GELS
+VL 12
+IS 1
+AR 93
+DI 10.3390/gels12010093
+DT Article
+PD JAN 21 2026
+PY 2026
+AB A biomimetic cartilage scaffold featuring a continuous hydroxyapatite
+   (HA) concentration gradient and a spatially curved architecture was
+   developed using a dual-channel mixing extrusion-based 3D printing
+   approach. By dynamically regulating the feeding rates of two bioinks
+   during printing, a continuous HA gradient decreasing from the bottom to
+   the top of the scaffold was precisely achieved, mimicking the
+   compositional transition from the calcified to the non-calcified
+   cartilage region in native articular cartilage. The integration of
+   gradient material deposition with synchronized multi-axis motion enabled
+   accurate fabrication of curved geometries with high structural fidelity.
+   The printed scaffolds exhibited stable swelling and degradation behavior
+   and showed improved compressive performance compared with step-gradient
+   counterparts. Rheological analysis confirmed that the bioinks possessed
+   suitable shear-thinning and recovery properties, ensuring printability
+   and shape stability during extrusion. In vitro evaluations demonstrated
+   good cytocompatibility, supporting bone marrow mesenchymal stem cell
+   (BMSC) adhesion and proliferation. Chondrogenic assessment based on
+   scaffold extracts indicated that the incorporation of HA and its
+   gradient distribution did not inhibit cartilage-related extracellular
+   matrix synthesis, confirming the biosafety of the composite hydrogel
+   system. Overall, this study presents a controllable and versatile
+   fabrication strategy for constructing curved, compositionally graded
+   cartilage scaffolds, providing a promising platform for the development
+   of biomimetic cartilage tissue engineering constructs.
+ZA 0
+ZS 0
+Z8 0
+ZR 0
+ZB 0
+TC 0
+Z9 0
+DA 2026-01-31
+UT WOS:001670434800001
+PM 41590118
+ER
+
+PT J
+AU Rahman, Taieba Tuba
+   Rahman, Al Mazedur
+   Pei, Zhijian
+   Wood, Nathan
+   Qin, Hongmin
+TI Effects of Coaxial Nozzle's Inner Nozzle Diameter on Filament Strength
+   and Gelation in Extrusion-Based 3D Printing with In Situ Ionic
+   Crosslinking
+SO BIOMIMETICS
+VL 9
+IS 10
+AR 589
+DI 10.3390/biomimetics9100589
+DT Article
+PD OCT 2024
+PY 2024
+AB This study systematically investigates the effects of the coaxial
+   nozzle's inner nozzle diameter on the strength and gelation of filaments
+   produced via extrusion-based 3D printing with in situ ionic
+   crosslinking. In this system, bioink (sodium alginate solution) was
+   extruded through the outer nozzle, and the ionic crosslinking solution
+   (calcium chloride solution) was extruded through the inner nozzle. The
+   outer nozzle diameter was fixed at 2.16 mm, and the inner nozzle
+   diameter was varied among 1.19, 0.84, and 0.584 mm. The results indicate
+   that, as the inner nozzle diameter decreased, filament strength
+   decreased, and filament gelation became poorer. These findings highlight
+   the importance of optimizing inner nozzle diameter for improved filament
+   strength and gelation in extrusion-based 3D printing with in situ ionic
+   crosslinking.
+ZR 0
+Z8 0
+TC 6
+ZS 0
+ZB 2
+ZA 0
+Z9 6
+DA 2024-10-31
+UT WOS:001343033100001
+PM 39451795
+ER
+
+PT J
+AU Bilkic, Ines
+   Sotelo, Diana
+   Anujarerat, Stephanie
+   Ortiz, Nickolas R.
+   Alonzo, Matthew
+   El Khoury, Raven
+   Loyola, Carla C.
+   Joddar, Binata
+TI Development of an extrusion-based 3D-printing strategy for clustering of
+   human neural progenitor cells
+SO HELIYON
+VL 8
+IS 12
+AR e12250
+DI 10.1016/j.heliyon.2022.e12250
+DT Article
+PD DEC 2022
+PY 2022
+AB 3D bioprinting offers a simplified solution for the engineering of
+   complex tissue parts for in-vitro drug discovery or, in-vivo
+   implantation. However, significant amount of challenges exist in 3D
+   bioprinting of neural tissues, as these are sensitive cell types to
+   handle via extrusion bioprinting techniques. We assessed the feasibility
+   of bioprinting human neural progenitor cells (NPCs) in 3D hydrogel
+   lattices using a fibrinogen-alginate-chitosan bioink, previously
+   optimized for neural-cell growth, and subsequently modified for
+   structural support during extrusion printing, in this study. The
+   original bioink used in this study was made by adding optimized amounts
+   of high- and medium-viscosity alginate to the fibrinogen-chitosan-based
+   bioink and making it extrudable under shear pressure. The mechanically
+   robust 3D constructs promoted NPC cluster formation and maintained their
+   morphology and viability during the entire culture period. This strategy
+   may be useful for co-culturing of NPCs along with other cell types such
+   as cardiac, vascular, and other cells during 3D bioprinting.
+ZS 0
+ZB 3
+Z8 0
+ZA 0
+ZR 0
+TC 10
+Z9 11
+DA 2023-11-24
+UT WOS:001093377400025
+PM 36636220
+ER
+
+PT J
+AU Rajabi, Mina
+   Cabral, Jaydee D.
+   Saunderson, Sarah
+   Ali, M. Azam
+TI 3D printing of chitooligosaccharide-polyethylene glycol diacrylate
+   hydrogel inks for bone tissue regeneration
+SO JOURNAL OF BIOMEDICAL MATERIALS RESEARCH PART A
+VL 111
+IS 9
+BP 1468
+EP 1481
+DI 10.1002/jbm.a.37548
+EA APR 2023
+DT Article
+PD SEP 2023
+PY 2023
+AB To date, lack of functional hydrogel inks has limited 3D printing
+   applications in tissue engineering. This study developed a series of
+   photocurable hydrogel inks based on chitooligosaccharide
+   (COS)-polyethylene glycol diacrylate (PEGDA) for extrusion-based 3D
+   printing of bone tissue scaffolds. The scaffolds were prepared by
+   aza-Michael addition of COS and PEGDA followed by photopolymerisation of
+   unreacted PEGDA. The hydrogel inks showed sufficient shear thinning
+   properties required for extrusion 3D printing. The printed scaffolds
+   exhibited excellent shape fidelity and fine microstructure with a
+   resolution of 250 mu m. By increasing the COS content, the swelling
+   ratio of the scaffolds decreased, while the compressive strength
+   increased. 3D printed COS-PEGDA scaffolds showed high viability of human
+   bone mesenchymal stem cells in vitro. In addition, scaffolds containing
+   2 wt% COS showed significantly higher alkaline phosphatase activity,
+   calcium deposition, and bioactivity in simulated body fluid compared to
+   the control (PEGDA). Altogether, 3D printed COS-PEGDA scaffolds
+   represent promising candidates for bone tissue regeneration.
+Z8 0
+TC 24
+ZS 0
+ZB 6
+ZR 0
+ZA 0
+Z9 24
+DA 2023-05-19
+UT WOS:000973641400001
+PM 37066870
+ER
+
+PT J
+AU Shin, Woohyeon
+   Chung, Kyeongwoon
+TI Preparation and Characterization of Poly(Acrylic Acid)-Based
+   Self-Healing Hydrogel for 3D Shape Fabrication via Extrusion-Based 3D
+   Printing
+SO MATERIALS
+VL 16
+IS 5
+AR 2085
+DI 10.3390/ma16052085
+DT Article
+PD MAR 2023
+PY 2023
+AB The three-dimensional (3D) printing of hydrogel is an issue of interest
+   in various applications to build optimized 3D structured devices beyond
+   2D-shaped conventional structures such as film or mesh. The materials
+   design for the hydrogel, as well as the resulting rheological
+   properties, largely affect its applicability in extrusion-based 3D
+   printing. Here, we prepared a new poly(acrylic acid)-based self-healing
+   hydrogel by controlling the hydrogel design factors based on a defined
+   material design window in terms of rheological properties for
+   application in extrusion-based 3D printing. The hydrogel is designed
+   with a poly(acrylic acid) main chain with a 1.0 mol% covalent
+   crosslinker and 2.0 mol% dynamic crosslinker, and is successfully
+   prepared based on radical polymerization utilizing ammonium persulfate
+   as a thermal initiator. With the prepared poly(acrylic acid)-based
+   hydrogel, self-healing characteristics, rheological characteristics, and
+   3D printing applicability are deeply investigated. The hydrogel
+   spontaneously heals mechanical damage within 30 min and exhibits
+   appropriate rheological characteristics, including G 'similar to 1075 Pa
+   and tan delta similar to 0.12, for extrusion-based 3D printing. Upon
+   application in 3D printing, various 3D structures of hydrogel were
+   successfully fabricated without showing structural deformation during
+   the 3D printing process. Furthermore, the 3D-printed hydrogel structures
+   exhibited excellent dimensional accuracy of the printed shape compared
+   to the designed 3D structure.
+ZA 0
+Z8 0
+TC 11
+ZR 0
+ZB 2
+ZS 0
+Z9 11
+DA 2023-03-24
+UT WOS:000947827900001
+PM 36903203
+ER
+
+PT J
+AU Lin, Zening
+   Jiang, Tao
+   Kinsella, Joseph Matthew
+   Shang, Jianzhong
+   Luo, Zirong
+TI Assessing roughness of extrusion printed soft materials using a
+   semi-quantitative method
+SO MATERIALS LETTERS
+VL 303
+AR 130480
+DI 10.1016/j.matlet.2021.130480
+EA JUL 2021
+DT Article
+PD NOV 15 2021
+PY 2021
+AB Extrusion printing with hydrogel materials is the most widely employed
+   bioprinting method at present. The smoothness of extruded filaments
+   affects the fidelity of printed structures heavily, which is considered
+   as one of the criteria to evaluate printing quality. A new method via
+   introducing a semi-quantitatively dimensionless number (Roughness
+   Number) is presented in this paper to better quantify the smoothness of
+   extrudates in hydrogel printing via extrusion. The main indices
+   affecting the roughness of the printed filaments are evaluated,
+   including nozzle geometry, translational speed, nozzle-platform gap,
+   pneumatic pressure, etc. The proposed paper guides the subsequent
+   synthesis of new biomaterials and establishes a potential framework for
+   the quality evaluation of extrusion 3D printing.
+TC 10
+ZS 0
+ZR 0
+ZA 0
+ZB 4
+Z8 3
+Z9 13
+DA 2021-09-01
+UT WOS:000686901900010
+ER
+
+PT J
+AU Gill, Amoljit Singh
+   Deol, Pameet Kaur
+   Kaur, Indu Pal
+TI An Update on the Use of Alginate in Additive Biofabrication Techniques
+SO CURRENT PHARMACEUTICAL DESIGN
+VL 25
+IS 11
+BP 1249
+EP 1264
+DI 10.2174/1381612825666190423155835
+DT Review
+PD 2019
+PY 2019
+AB Background: Solid free forming (SFF) technique also called additive
+   manufacturing process is immensely popular for biofabrication owing to
+   its high accuracy, precision and reproducibility.
+   Method: SFF techniques like stereolithography, selective laser
+   sintering, fused deposition modeling, extrusion printing, and inkjet
+   printing create three dimension (3D) structures by layer by layer
+   processing of the material. To achieve desirable results, selection of
+   the appropriate technique is an important aspect and it is based on the
+   nature of biomaterial or bioink to be processed.
+   Result & Conclusion: Alginate is a commonly employed bioink in
+   biofabrication process, attributable to its nontoxic, biodegradable and
+   biocompatible nature; low cost; and tendency to form hydrogel under mild
+   conditions. Furthermore, control on its rheological properties like
+   viscosity and shear thinning, makes this natural anionic polymer an
+   appropriate candidate for many of the SFF techniques. It is endeavoured
+   in the present review to highlight the status of alginate as bioink in
+   various SFF techniques.
+ZS 0
+TC 6
+Z8 0
+ZB 3
+ZA 0
+ZR 0
+Z9 8
+DA 2019-01-01
+UT WOS:000478963600009
+PM 31020933
+ER
+
+PT J
+AU Koltsov, Semyon I.
+   Statsenko, Tatiana G.
+   Morozova, Sofia M.
+TI Modification of Commercial 3D Fused Deposition Modeling Printer for
+   Extrusion Printing of Hydrogels
+SO POLYMERS
+VL 14
+IS 24
+AR 5539
+DI 10.3390/polym14245539
+DT Article
+PD DEC 2022
+PY 2022
+AB In this paper, we report a simple modification of a commercially
+   available printer with fused deposition modeling (FDM) technology for
+   the implementation of extrusion printing of hydrogels. The main
+   difference between an FDM printer and a gel-extrusion printer is their
+   material propulsion system, which has to deal with ether a solid rod or
+   liquid. By application of plastic 3D printing on an FDM printer,
+   specific details, namely, the plunger system and parts of the gel supply
+   system, were produced and combined with a modified printer. Two types of
+   printing of polymer hydrogels were optimized: droplet and filament
+   modes. The rheological ranges suitable for printing for each method were
+   indicated, and the resolution of the samples obtained and the algorithms
+   for creating g-code via Python scripts were given. We have shown the
+   possibility of droplet printing of microspheres with a diameter of 100
+   microns and a distance between spheres of 200 microns, as well as
+   filament printing of lines with a thickness of 300-2000 microns, which
+   is appropriate accuracy in comparison with commercial printers. This
+   method, in addition to scientific groups, will be especially promising
+   for educational tasks (as a practical work for engineering students or
+   for the introduction of 3D printing into school classes) and industrial
+   groups, as a way to implement 3D extrusion printing of composite polymer
+   hydrogels in a time- and cost-effective way.
+TC 10
+ZA 0
+Z8 0
+ZR 0
+ZS 0
+ZB 0
+Z9 10
+DA 2023-01-09
+UT WOS:000904133600001
+PM 36559906
+ER
+
+PT J
+AU Erkoc, Pelin
+   Uvak, Ileyna
+   Nazeer, Muhammad Anwaar
+   Batool, Syeda Rubab
+   Odeh, Yazan Nitham
+   Akdogan, Ozan
+   Kizilel, Seda
+TI 3D Printing of Cytocompatible Gelatin-Cellulose-Alginate Blend Hydrogels
+SO MACROMOLECULAR BIOSCIENCE
+VL 20
+IS 10
+AR 2000106
+DI 10.1002/mabi.202000106
+EA AUG 2020
+DT Article
+PD OCT 2020
+PY 2020
+AB 3D bioprinting of hydrogels has gained great attention due to its
+   potential to manufacture intricate and customized scaffolds that provide
+   favored conditions for cell proliferation. Nevertheless, plain natural
+   hydrogels can be easily disintegrated, and their mechanical strengths
+   are usually insufficient for printing process. Hence, composite
+   hydrogels are developed for 3D printing. This study aims to develop a
+   hydrogel ink for extrusion-based 3D printing which is entirely composed
+   of natural polymers, gelatin, alginate, and cellulose. Physicochemical
+   interactions between the components of the intertwined
+   gelatin-cellulose-alginate network are studied via altering copolymer
+   ratios. The structure of the materials and porosity are assessed using
+   infrared spectroscopy, swelling, and degradation experiments. The
+   utility of this approach is examined with two different crosslinking
+   strategies using glutaraldehyde or CaCl2. Multilayer cylindrical
+   structures are successfully 3D printed, and their porous structure is
+   confirmed by scanning electron microscopy and Brunauer-Emmett-Teller
+   surface area analyses. Moreover, cytocompatibility of the hydrogel
+   scaffolds is confirmed on fibroblast cells. The developed material is
+   completely natural, biocompatible, economical, and the method is facile.
+   Thus, this study is important for the development of advanced functional
+   3D hydrogels that have considerable potential for biomedical devices and
+   artificial tissues.
+ZB 24
+Z8 6
+TC 64
+ZR 0
+ZA 0
+ZS 0
+Z9 69
+DA 2020-08-26
+UT WOS:000558816900001
+PM 32790232
+ER
+
+PT J
+AU Zhang, Hongbiao
+   Yu, Ran
+   Xia, Yuhao
+   Liu, Jiawei
+   Tu, Rong
+   Shi, Ji
+   Dai, Honglian
+TI Effect of magnesium and calcium ions on the strength and
+   biofunctionality of GelMA/SAMA composite hydrogels
+SO JOURNAL OF MATERIALS CHEMISTRY B
+VL 12
+IS 41
+BP 10692
+EP 10704
+DI 10.1039/d4tb00666f
+EA SEP 2024
+DT Article
+PD OCT 23 2024
+PY 2024
+AB Natural polymers and synthetic polymers have been extensively studied as
+   scaffold materials, with the former offering advantages such as
+   biocompatibility, biodegradability, and structural similarity to the
+   natural extracellular matrix (ECM). However, the use of natural polymers
+   in extrusion-based 3D printing has been limited by their poor mechanical
+   properties and challenging rheological properties. In this study,
+   gelatin and sodium alginate were utilized as scaffold materials, with
+   the addition of Ca2+ and Mg2+ components to enhance their physical and
+   chemical properties, and influence early cell behavior. Subsequently,
+   these materials were fabricated into scaffolds using 3D printing. Our
+   results demonstrated that the addition of Ca2+ and Mg2+ could improve
+   the compactness of the 3D network structure, mechanical strength,
+   swelling properties and degradation properties of methacrylated
+   gelatin/methacrylated sodium alginate (GelMA/SAMA) composite hydrogel.
+   In vitro cell tests revealed that the GelMA/SAMA composite hydrogel
+   exhibited negligible cytotoxicity and promoted early cell viability,
+   particularly with the higher concentration of Mg2+ in the material.
+   Notably, the extrusion 3D printing process successfully produced
+   GelMA/SAMA scaffolds. These results collectively indicate that
+   GelMA/SAMA composite scaffolds hold promise as potential biomaterials
+   for tissue engineering applications.
+   Natural polymers and synthetic polymers have been extensively studied as
+   scaffold materials, with the former offering advantages such as
+   biocompatibility, biodegradability, and structural similarity to the
+   natural extracellular matrix (ECM).
+ZS 0
+TC 7
+ZR 0
+ZB 3
+ZA 0
+Z8 0
+Z9 7
+DA 2024-09-30
+UT WOS:001320058300001
+PM 39315761
+ER
+
+PT J
+AU Garcia-Garcia, Ane
+   Silvan, Unai
+   Perez-Alvarez, Leyre
+   Lanceros, Senentxu
+TI Comparing the Printability, Biological and Physicochemical Properties of
+   Bio-Based Photo-Crosslinkable Hydrogels
+SO POLYMERS
+VL 17
+IS 21
+AR 2867
+DI 10.3390/polym17212867
+DT Article
+PD OCT 28 2025
+PY 2025
+AB Bio-based photo-crosslinkable hydrogels are used in tissue engineering
+   as three-dimensional printable scaffolds due to their functional and
+   biological similarities with the extracellular matrix (ECM). In this
+   work, emerging bioink candidates such as chitosan, alginate and
+   gelatin-based photo-crosslinkable hydrogel were developed using
+   extrusion-based 3D printing to establish a better understanding of their
+   applicability. The polymers were methacrylated by the same
+   methacrylation reaction pathway, which enabled successful light-induced
+   3D printing. Morphology, swelling (6-40%), mechanical (Young's modulus,
+   0.1-0.5 KPa) and rheological properties (300-1000 Pa), degradation
+   kinetics (10->60 days) and printability of the gels were also
+   characterized in identical conditions for the first time.
+   3D-printability results indicated that methacrylated gelatin enhanced
+   printability, shape fidelity and integrity of printed structures
+   compared to methacrylated alginate, which presents structural
+   instability and poorer printing control due to its low crosslink
+   density. Moreover, cell attachment and Live/Dead assays using bone
+   marrow-derived mesenchymal stem cells (BM-MSCs) showed that all
+   formulations have good biocompatibility for use as scaffolds.
+   Specifically, gelatin-based hydrogels showed a higher level of BM-MSCs
+   attachment and spreading than the other types of hydrogels. Overall, our
+   results suggest that the hydrogels based on these three biopolymers
+   present good potential as a biomaterial for light-induced
+   extrusion-based 3D printing.
+ZB 0
+Z8 0
+ZS 0
+ZR 0
+TC 3
+ZA 0
+Z9 3
+DA 2025-11-20
+UT WOS:001615115700001
+PM 41228628
+ER
+
+PT J
+AU Das, Soumitra
+   Basu, Bikramjit
+TI Extrusion-based 3D printing of gelatin methacryloyl with nanocrystalline
+   hydroxyapatite
+SO INTERNATIONAL JOURNAL OF APPLIED CERAMIC TECHNOLOGY
+VL 19
+IS 2
+BP 924
+EP 938
+DI 10.1111/ijac.13885
+EA OCT 2021
+DT Article
+PD MAR 2022
+PY 2022
+AB The particle shape and size distribution of inorganic fillers play a
+   crucial role in the scaffold buildability when those are incorporated in
+   the viscoelastic polymers. In order to address this issue, the phase
+   pure rod-shaped nanocrystalline hydroxyapatite (HAp) powders with
+   varying particle sizes and shapes were synthesized by a one-pot
+   hydrothermal method without any regulatory surfactant at an initial
+   solution pH of 9. As-synthesized nanocrystalline HAp particles (0-5 wt%)
+   were incorporated into 15 wt% pre-cross-linked gelatin methacryloyl
+   (GelMA) hydrogel matrix to fabricate a predesigned scaffold architecture
+   using a custom-made 3D bioprinter. The printing parameters (nozzle
+   diameter, extrusion pressure, and printing speed) were optimized for
+   each composition. The biophysical properties (uniaxial compression
+   behavior, swelling ratio, and in vitro degradation) of the composite
+   hydrogel scaffolds were critically analyzed to unravel the role of
+   nano-sized HAp addition. The compression strength and modulus were
+   substantially improved, while the rate of water uptake and bio-enzymatic
+   degradation significantly reduced with HAp content. We propose that the
+   inorganic-organic nanocomposite hydrogel could be efficiently assembled
+   to formulate a potential bioink for 3D bioprinting applications toward
+   tissue regeneration.
+ZA 0
+ZR 0
+ZS 0
+Z8 0
+TC 21
+ZB 8
+Z9 23
+DA 2021-10-02
+UT WOS:000702750600001
+ER
+
+PT J
+AU von Witzleben, Max
+   Liu, Suihong
+   Sembdner, Philipp
+   Holtzhausen, Stefan
+   Blum, Sophia Freya Ulrike
+   Luetzner, Joerg
+   Kilian, David
+   Nimtschke, Ute
+   Gelinsky, Michael
+   Lode, Anja
+   Bretschneider, Henriette
+TI Additive manufacturing of patient-specific, biphasic implants with zonal
+   design for regeneration of osteochondral defects-critical evaluation of
+   the work flow from clinical MRI data to implantation
+SO MATERIALS TODAY BIO
+VL 32
+AR 101858
+DI 10.1016/j.mtbio.2025.101858
+EA MAY 2025
+DT Article
+PD JUN 2025
+PY 2025
+AB Ideally, the combination of clinical imaging techniques with additive
+   manufacturing processes enables the fabrication of patient-specific
+   regenerative implants that precisely fit into the defect site, promoting
+   native tissue restoration while gradually degrading. Osteochondral
+   defects, affecting both cartilage and subchondral bone in joints are
+   best visualized using magnetic resonance imaging (MRI). In this study, a
+   workflow for computer-aided manufacturing of patient-specific
+   osteochondral implants based on geometrical data obtained from MRI scans
+   was evaluated in a clinically relevant setting. Artificial osteochondral
+   defects were created in femoral condyles of human body donors and
+   scanned with MRI. 'Computer-Aided Design' (CAD) models for bone and
+   cartilage components served as basis for designing defect-specific
+   trizonal implants consisting of (i) a bone, (ii) an interlocking, and
+   (iii) a cartilage zone. These implants were fabricated using
+   multi-channel 3D extrusion printing, using a calcium phosphate cement as
+   a bone substitute and an alginate-based hydrogel as a cartilage
+   substitute material-with both materials alternately printed in the
+   interlocking zone. After fabrication, the constructs were implanted into
+   the corresponding defects, and assessed for fit accuracy via clinical
+   imaging. The entire process chain was successfully conducted under
+   near-clinical conditions by an interdisciplinary team of engineers,
+   radiologist and surgeons, during which critical points were identified.
+   Due to the inherent resolution limitations of clinical MRI and
+   extrusion-based 3D printing, inaccuracies in implant fitting occurred;
+   strategies to address these challenges were identified by integrating
+   design tolerances and applying minor intraoperative adjustments.
+ZB 1
+TC 4
+ZA 0
+ZR 0
+ZS 0
+Z8 0
+Z9 4
+DA 2025-05-31
+UT WOS:001496042400006
+PM 40487158
+ER
+
+PT J
+AU Abramov, Andrey
+   Sulkhanov, Yan
+   Menshutina, Natalia
+TI Multi-Material Extrusion-Based 3D Printing of Hybrid Scaffolds for
+   Tissue Engineering Application
+SO GELS
+VL 12
+IS 2
+AR 123
+DI 10.3390/gels12020123
+DT Article
+PD JAN 29 2026
+PY 2026
+AB Additive manufacturing of hydrogel-based scaffolds requires concurrent
+   control of material rheology and extrusion dynamics, especially in
+   multi-material architectures. In this work, we develop a modular
+   multi-material extrusion-based 3D-printing platform that combines a
+   filament-fed extruder for thermoplastic polymers with a piston-driven
+   extruder for viscous gel inks, together with an empirical calibration
+   procedure for gel dosing. The calibration algorithm optimizes the
+   pre-extrusion and retraction displacement (EPr/R) based on stepwise
+   extrusion experiments and reduces the discrepancy between theoretical
+   and measured deposited mass for shear-thinning alginate gels to below
+   the prescribed tolerance. The calibrated system is then used to
+   fabricate two representative hybrid constructs: partially crosslinked
+   sodium alginate scaffolds with an internal hollow channel supported by a
+   removable polycaprolactone framework, and self-supporting structures
+   based on a sodium alginate-chitosan polyelectrolyte complex obtained by
+   sequential co-extrusion. The resulting constructs remain mechanically
+   stable after ionic crosslinking and solvent treatment and can
+   subsequently be converted into highly porous scaffolds by freeze- or
+   supercritical drying. The proposed combination of hardware architecture
+   and extrusion calibration enables reproducible multi-material 3D
+   printing of hydrogel-thermoplastic hybrid scaffolds and can be readily
+   adapted to other gel-based inks for tissue engineering applications.
+ZA 0
+ZS 0
+ZR 0
+TC 0
+ZB 0
+Z8 0
+Z9 0
+DA 2026-03-01
+UT WOS:001700196100001
+PM 41744995
+ER
+
+PT J
+AU Nagaraja, Kasula
+   Bhattacharyya, Amitava
+   Jung, Minsik
+   Kim, Dajeong
+   Khatun, Mst Rita
+   Noh, Insup
+TI 3D Bioprintable Self-Healing Hyaluronic Acid Hydrogel with Cysteamine
+   Grafting for Tissue Engineering
+SO GELS
+VL 10
+IS 12
+AR 780
+DI 10.3390/gels10120780
+DT Article
+PD DEC 2024
+PY 2024
+AB The abundance of hyaluronic acid (HA) in human tissues attracts its
+   thorough research in tissue regenerating scaffolds and 3D bioprintable
+   hydrogel preparation. Though methacrylation of HA can lead to
+   photo-crosslinkable hydrogels, the catalyst has toxicity concerns, and
+   the hydrogel is not suitable for creating stable complex 3D structures
+   using extrusion 3D bioprinting. In this study, a dual crosslinking on
+   methacrylated HA is introduced, using cysteamine-grafted HA and varying
+   concentrations of 2-hydroxy ethyl acrylate. The resultant hydrogel is
+   suitable for extrusion 3D printing (or bioprinting), mechanically
+   robust, self-standing, stable in phosphate-buffered saline at 37 degrees
+   C for more than 42 days, has high water absorption capacity with a low
+   swelling ratio (1.5), and exhibits self-healing and adhesive properties.
+   Complex 3D structures like ears and pyramid shapes with more than 2 cm
+   of height are 3D printed using the optimized composition. All the
+   synthesized hydrogels have shown nontoxicity and cell-supportiveness.
+   Loading of cells, tetracycline, and bovine serum albumin into the
+   hydrogel led to better bioink properties such as cell attachment,
+   growth, and proliferation for osteoblast cells. The test results suggest
+   that this hydrogel is biocompatible and has potential for 3D bioprinting
+   of self-standing structures in bioink form in tissue engineering and
+   regenerative medicine.
+Z8 0
+ZA 0
+TC 11
+ZR 0
+ZB 2
+ZS 0
+Z9 11
+DA 2024-12-31
+UT WOS:001384011700001
+PM 39727538
+ER
+
+PT J
+AU Tolabi, Hamidreza
+   Nazarpak, Masoumeh Haghbin
+   Solouk, Atefeh
+   Shokrollahi, Mahvash
+TI 3D Printing of genipin crosslinked alginate/gelatin Ink for tissue
+   engineering application
+SO INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES
+VL 329
+AR 147839
+DI 10.1016/j.ijbiomac.2025.147839
+EA SEP 2025
+PN 1
+DT Article
+PD NOV 2025
+PY 2025
+AB Tissue engineering demands scaffolds that replicate the extracellular
+   matrix to foster cell growth and tissue regeneration. This study
+   introduces a novel 3D-printable bioink formulated from a composite of 7
+   % gelatin and 9 % alginate, crosslinked with genipin, a naturally
+   derived, low-toxicity agent at concentrations of 0 %, 0.1 %, 0.5 %, and
+   1 %. Optimized for extrusion-based 3D printing at 15 degrees C, the
+   bioink achieved excellent shape fidelity, enabling the fabrication of
+   mechanically robust and biologically supportive scaffolds.
+   Physicochemical characterization revealed that genipin crosslinking
+   enhanced the compressive modulus (up to 0.023 MPa at 1 % genipin) and
+   degradation resistance, though higher concentrations reduced the
+   swelling ratio. Biological evaluations with human dermal fibroblasts
+   demonstrated superior cell viability (>100 %) and cell adhesion at 0.1 %
+   and 0.5 % genipin; while 1 % genipin decreased cell adhesion and
+   viability to 81 % and impaired hemocompatibility (>5 % hemolysis). These
+   findings highlight the tunable characteristics of genipin-crosslinked
+   alginate/gelatin hydrogels, offering a versatile platform for
+   engineering functional tissue constructs with balanced mechanical and
+   biological properties, suitable for advanced tissue engineering
+   applications.
+ZR 0
+TC 5
+Z8 0
+ZB 1
+ZS 0
+ZA 0
+Z9 5
+DA 2025-10-11
+UT WOS:001584555400001
+PM 40987366
+ER
+
+PT J
+AU Wu, Huiquan
+   Xu, Feng
+   Jin, Hang
+   Xue, Mingcheng
+   Zhang, Wangzihan
+   Yang, Jianhui
+   Huang, Junyi
+   Jiang, Yuqing
+   Qiu, Bin
+   Lin, Bin
+   Gao, Qiang
+   Chen, Songyue
+   Sun, Daoheng
+TI 3D Nanofiber-Assisted Embedded Extrusion Bioprinting for Oriented
+   Cardiac Tissue Fabrication
+SO ACS BIOMATERIALS SCIENCE & ENGINEERING
+VL 10
+IS 11
+BP 7256
+EP 7265
+DI 10.1021/acsbiomaterials.4c01611
+EA OCT 2024
+DT Article
+PD OCT 19 2024
+PY 2024
+AB Three-dimensional (3D) bioprinting technology stands out as a promising
+   tissue manufacturing process to control the geometry precisely with
+   cell-loaded bioinks. However, the isotropic culture environment within
+   the bioink and the lack of topographical cues impede the formation of
+   oriented cardiac tissue. To overcome this limitation, we present a novel
+   method named 3D nanofiber-assisted embedded bioprinting (3D-NFEP) to
+   fabricate cardiac tissue with an oriented morphology. Aligned 3D
+   nanofiber scaffolds were fabricated by divergence electrospinning, which
+   provided structural support for printing of the low-viscosity bioink and
+   structural induction to cardiomyocytes. Cells adhered to the aligned
+   fibers after hydrogel degradation, and a high degree of cell alignment
+   was observed. This technology was also demonstrated as a feasible
+   solution for multilayer cell printing. Therefore, 3D-NFEP was
+   demonstrated as a promising method for bioprinting oriented cardiac
+   tissue with low-viscosity bioink and is expected to be applied for
+   structured and cardiac tissue engineering.
+TC 9
+ZS 0
+ZA 0
+ZR 0
+ZB 5
+Z8 2
+Z9 11
+DA 2024-10-30
+UT WOS:001338415900001
+PM 39425970
+ER
+
+PT J
+AU Lu, Jianyu
+   Mai, Yuening
+   Liu, Lanlan
+   Du, Yiyao
+   Guo, Xinya
+   Zhang, Wei
+   Tong, Xirui
+   Liu, Yingying
+   Huang, Runzhi
+   Ji, Shizhao
+TI 3D-Printed Gelatin Methacryloyl/Collagen Hydrogel Scaffold as Hemostatic
+   and Antibacterial Wound Dressing
+SO 3D PRINTING AND ADDITIVE MANUFACTURING
+DI 10.1177/23297662251400150
+EA JAN 2026
+DT Article; Early Access
+PY 2026
+AB Uncontrolled bleeding and wound infections remain critical challenges in
+   clinical trauma management, necessitating advanced dressings that
+   integrate rapid hemostatic, antimicrobial property, and tissue
+   regeneration. In this study, we developed a multifunctional 3D-printed
+   hydrogel scaffold using gelatin methacryloyl (GelMA), collagen, and
+   polyhexamethylene biguanide to address these unmet needs. The
+   GelMA/collagen bioink was optimized for extrusion-based 3D printing
+   through systematic parameter tuning, enabling precise fabrication of
+   porous scaffolds with tailored architectures. The 3D-printed hydrogel
+   dressings were designed to address various wound repair requirements.
+   Experimental results demonstrated their biocompatibility, ability to
+   promote cell proliferation, and antimicrobial efficacy in vitro.
+   Hemostatic performance was evaluated in rat liver and femoral artery
+   bleeding models, whereas a full-thickness wound model in mice assessed
+   their in vivo healing efficacy. The integration of advanced biomaterials
+   with 3D printing technology enables the creation of more efficient and
+   multifunctional wound repair products, providing faster and more
+   effective therapeutic options for patients.
+ZS 0
+ZB 0
+ZR 0
+TC 0
+ZA 0
+Z8 0
+Z9 0
+DA 2026-01-28
+UT WOS:001667832300001
+ER
+
+PT J
+AU Petta, D.
+   D'Amora, U.
+   Ambrosio, L.
+   Grijpma, D. W.
+   Eglin, D.
+   D'Este, M.
+TI Hyaluronic acid as a bioink for extrusion-based 3D printing
+SO BIOFABRICATION
+VL 12
+IS 3
+AR 032001
+DI 10.1088/1758-5090/ab8752
+DT Review
+PD JUL 2020
+PY 2020
+AB Biofabrication is enriching the tissue engineering field with new ways
+   of producing structurally organized complex tissues. Among the numerous
+   bioinks under investigation, hyaluronic acid (HA) and its derivatives
+   stand out for their biological relevance, cytocompatibility,
+   shear-thinning properties, and potential to fine-tune the desired
+   properties with chemical modification. In this paper, we review the
+   recent advances on bioinks containing HA. The available literature is
+   presented based on subjects including the rheological properties in
+   connection with printability, the chemical strategies for endowing HA
+   with the desired properties, the clinical application, the most advanced
+   preclinical studies, the advantages and limitations in comparison with
+   similar biopolymer-based bioinks, and future perspectives.
+ZS 0
+Z8 5
+TC 172
+ZR 0
+ZB 73
+ZA 0
+Z9 193
+DA 2020-06-16
+UT WOS:000538446200001
+PM 32259809
+ER
+
+PT J
+AU Placone, Jesse K.
+   Engler, Adam J.
+TI Recent Advances in Extrusion-Based 3D Printing for Biomedical
+   Applications
+SO ADVANCED HEALTHCARE MATERIALS
+VL 7
+IS 8
+AR 1701161
+DI 10.1002/adhm.201701161
+DT Article
+PD APR 25 2018
+PY 2018
+AB Additive manufacturing, or 3D printing, has become significantly more
+   commonplace in tissue engineering over the past decade, as a variety of
+   new printing materials have been developed. In extrusion-based printing,
+   materials are used for applications that range from cell free printing
+   to cell-laden bioinks that mimic natural tissues. Beyond single tissue
+   applications, multi-material extrusion based printing has recently been
+   developed to manufacture scaffolds that mimic tissue interfaces. Despite
+   these advances, some material limitations prevent wider adoption of the
+   extrusion-based 3D printers currently available. This progress report
+   provides an overview of this commonly used printing strategy, as well as
+   insight into how this technique can be improved. As such, it is hoped
+   that the prospective report guides the inclusion of more rigorous
+   material characterization prior to printing, thereby facilitating
+   cross-platform utilization and reproducibility.
+ZS 0
+TC 367
+ZR 0
+ZB 122
+Z8 17
+ZA 0
+Z9 435
+DA 2018-04-25
+UT WOS:000430804800007
+PM 29283220
+ER
+
+PT J
+AU Tajik, Sanaz
+   Garcia, Camila Negron
+   Gillooley, Samantha
+   Tayebi, Lobat
+TI 3D Printing of Hybrid-Hydrogel Materials for Tissue Engineering: a
+   Critical Review
+SO REGENERATIVE ENGINEERING AND TRANSLATIONAL MEDICINE
+VL 9
+IS 1
+BP 29
+EP 41
+DI 10.1007/s40883-022-00267-w
+EA AUG 2022
+DT Review
+PD MAR 2023
+PY 2023
+AB Purpose Key natural polymers, known as hydrogels, are an important group
+   of materials in the design of tissue-engineered constructs that can
+   provide a suitable habitat for cell attachment and proliferation.
+   However, in comparison to tissues within the body, these hydrogels
+   display poor mechanical properties. Such properties cause challenges in
+   3D printing of hydrogel scaffolds as well as their surgical handling
+   after fabrication. For this reason, the purpose of this study is to
+   critically review the 3D printing processes of hydrogels and their
+   characteristics for tissue engineering application. Methods A search of
+   Google Scholar and PubMed has been performed from 2003 to February 2022
+   using a combination of keywords. A review of the types of 3D printing is
+   presented. Additionally, different types of hydrogels and
+   nano-biocomposite materials for 3D printing application are critically
+   reviewed. The rheological properties and crosslinking mechanisms for the
+   hydrogels are assessed. Results Extrusion-based 3D printing is the most
+   common practice for constructing hydrogel-based scaffolds, and it allows
+   for the use of varying types of polymers to enhance the properties and
+   printability of the hydrogel-based scaffolds. Rheology has been found to
+   be exceedingly important in the 3D printing process; however,
+   shear-thinning and thixotropic characteristics should also be present in
+   the hydrogel. Despite these features of extrusion-based 3D printing,
+   there are limitations to its printing resolution and scale. Conclusion
+   Combining natural and synthetic polymers and a variety of nanomaterials,
+   such as metal, metal oxide, non-metal, and polymeric, can enhance the
+   properties of hydrogel and provide additional functionality to their
+   3D-printed constructs. Lay Summary Essential natural materials, known as
+   hydrogels, are important for the design of tissue-engineered constructs
+   that allow for cells to attach and grow while receiving the nutrients
+   necessary for growth as well. However, in comparison to the cells in the
+   body, the hydrogels have poor functional properties. Because of this,
+   the purpose of this study is to assess the 3D printing processes of the
+   hydrogels, and the appropriate characteristics of the hydrogels that
+   allow this material to be useful in tissue engineering processes. A
+   review of the types of 3D printing is presented, and the different types
+   of materials used for 3D printing are also assessed. Lastly, the
+   properties of hydrogels that make them ideal for 3D printing are
+   reviewed. The most common type of 3D printing is extrusion-based 3D
+   printing. It allows for the use of different types of natural materials
+   to enhance the properties and printing ability for the hydrogel-based
+   cellular environment. The flow of a material is found to be important in
+   3D printing as well as the consistency and capability of a material.
+   However, there are challenges to the 3D printing quality and size for
+   extrusion-based 3D printing. Overall, different 3D printing techniques
+   should be created to enhance the construction capabilities of 3D
+   printing to meet the most favorable environment for cellular growth and
+   attachment.
+ZR 0
+Z8 0
+ZB 7
+TC 36
+ZS 0
+ZA 0
+Z9 36
+DA 2022-08-09
+UT WOS:000834704400002
+PM 37193257
+ER
+
+PT J
+AU Peleg-Evron, Or
+   Hen, Noy
+   Davidovich-Pinhas, Maya
+   Levenberg, Shulamit
+   Bianco-Peled, Havazelet
+TI Design and Characterization of Yeast Protein-Polysaccharide Bioink
+   Blends for 3D Printing
+SO POLYSACCHARIDES
+VL 6
+IS 4
+AR 101
+DI 10.3390/polysaccharides6040101
+DT Article
+PD NOV 10 2025
+PY 2025
+AB Yeast protein (YP) offers nutritional and sustainable benefits; however,
+   its poor gelation properties limit its use in soft material
+   formulations. This study investigates the rheological behavior and the
+   formation of crosslinked networks using YP-polysaccharide mixtures for
+   extrusion-based 3D printing. Binary bioink blends with alginate (Alg) or
+   xanthan gum (XG) showed enhanced viscosity and exhibited shear-thinning
+   properties. However, a high concentration of Alg negatively affected the
+   material's thixotropic recovery. On the other hand, YP-XG bioink
+   displayed more pronounced elastic behavior and demonstrated thixotropic
+   recovery, though they lacked the capacity for ionic crosslinking. A
+   triple bioink formulation consisting of 8% (w/v) YP, 2% (w/v) Alg, and
+   0.5% (w/v) XG effectively combined the advantages of both
+   polysaccharides. Alg provided structural stability through calcium
+   crosslinking, while XG offered rheological flexibility. These bioinks
+   were successfully printed using embedded 3D printing and maintained
+   their shape fidelity after printing. The crosslinked triple hydrogel
+   exhibited good mechanical strength, volume retention after crosslinking,
+   structural integrity under compression of up to 70%, and recovery after
+   deformation that indicates high structural stability. This research
+   presents an effective strategy to enhance the application of
+   yeast-derived proteins in sustainable, animal-free 3D printed food
+   products and other soft biomaterials.
+ZS 0
+ZR 0
+ZB 0
+ZA 0
+TC 2
+Z8 0
+Z9 2
+DA 2026-01-09
+UT WOS:001646506700001
+ER
+
+PT J
+AU Murali, Athira
+   Parameswaran, Ramesh
+TI Extrusion 3D printing advances for craniomaxillofacial bone tissue
+   engineering
+SO POLYMER-PLASTICS TECHNOLOGY AND MATERIALS
+VL 63
+IS 7
+BP 889
+EP 912
+DI 10.1080/25740881.2024.2307351
+EA JAN 2024
+DT Review
+PD MAY 2 2024
+PY 2024
+AB 3D printing assisted tissue engineering has been a research hotspot for
+   decades. Due to the uniqueness and complexity of craniomaxillofacial
+   (CMF) bone, a thorough understanding of anatomy and mechanics is
+   imperative to restore damaged tissues. Bone grafting is the standard
+   clinical strategy to treat CMF injuries. However, for enhanced bone
+   regeneration, tissue-mimicking biomaterial design incorporating
+   biological molecules, stem cells, osteoinductive cues and growth factors
+   promoting cell-material interaction is very much pertinent. Extrusion
+   three-dimensional (3D) printing offers a new domain for cell-free
+   printing to cell-laden bioinks, matching the physical, chemical,
+   mechanical and biological properties of the native tissue. Herein, a
+   comprehensive review is presented on the most common extrusion printing
+   techniques, focusing on the versatility of extrusion 3D printing in
+   material design and printability to achieve advanced clinical outcomes.
+   In addition, a concise glimpse of the advantages of medical 3D printing
+   and the advanced strategies to enhance CMF tissue regeneration are also
+   provided. A succinct discussion on the significance of artificial
+   intelligence (AI) in the optimization of print fidelity to reduce the
+   complexity of the biofabrication process is also reviewed.
+ZA 0
+ZS 0
+TC 12
+ZB 6
+Z8 0
+ZR 0
+Z9 13
+DA 2024-02-05
+UT WOS:001152387200001
+ER
+
+PT J
+AU Goudarzi, Azin
+   Karami, Tahmineh
+   Abdelamir Mohammad, Hussein
+   Akrami, Mohammad
+   Mohammadi, Saeid
+   Haririan, Ismaeil
+TI Dual extrusion-based 3D-printed core-shell tablets for colorectal
+   delivery of Mebeverine hydrochloride
+SO DRUG DEVELOPMENT AND INDUSTRIAL PHARMACY
+VL 51
+IS 12
+BP 1856
+EP 1870
+DI 10.1080/03639045.2025.2573673
+EA OCT 2025
+DT Article
+PD DEC 2 2025
+PY 2025
+AB ObjectiveThis study aimed to fabricate a delayed-release tablet of
+   Mebeverine hydrochloride using a novel dual extrusion-based 3D printing
+   approach to improve the management of irritable bowel syndrome
+   (IBS).SignificanceThis study highlights a dual extrusion-based 3D
+   printing approach that integrates a hydrogel core of Mebeverine
+   hydrochloride with a melt-extruded polymeric shell in a single step,
+   protecting from acidic and thermal stress while achieving controlled
+   release. The 3D-printed tablet meets USP quality standards,
+   demonstrating a promising strategy for IBS management and personalized
+   therapy.MethodsThe tablet design combines a drug-loaded hydrogel core
+   with a melted extruded polymeric shell, created simultaneously in a
+   single printing process. While the shell formed through melt extrusion
+   (ME) using an optimized blend Kollidon (R) VA 64, PEG 4000, HPMCP,
+   Eudragit RL100, triethyl citrate, and talc, the hydrogel core
+   methylcellulose, sodium alginate, sodium chloride, and the drug,
+   deposited into the internal cavity by pressure-assisted micro-syringe
+   (PAM) extrusion.ResultsThe resultant tablet limited drug release in
+   acidic circumstances while achieving 98.6% drug release over 12 h in
+   phosphate buffer. Weight variation, friability, hardness, assay, and
+   content uniformity met USP specifications. SEM imaging indicated smooth
+   and consistent surface morphology. Moreover, FTIR spectrums showed no
+   unwanted chemical interactions, TGA and DSC analysis verified the
+   thermal stability the drug and excipients at printing
+   temperatures.ConclusionsThe dual extrusion based-3D printing of
+   drug-loaded hydrogel and thermoplastic polymers provides a promising
+   delayed-release single dosage to deliver of thermo- and acid-labile
+   drugs for the management of IBS and associated gastrointestinal
+   disorders.
+ZA 0
+Z8 0
+ZR 0
+ZS 0
+ZB 1
+TC 1
+Z9 1
+DA 2025-10-30
+UT WOS:001599570700001
+PM 41118510
+ER
+
+PT J
+AU Jadhav, Mayur
+   Sharma, Peeyush Kumar
+   Mahajan, Shriram
+   Banerjee, Sanjay K.
+   Kaity, Santanu
+   Banerjee, Subham
+TI Synchronous semi-solid extrusion and photopolymerization of
+   antimicrobial dressing hydrogel for wound healing
+SO CARBOHYDRATE POLYMER TECHNOLOGIES AND APPLICATIONS
+VL 7
+AR 100461
+DI 10.1016/j.carpta.2024.100461
+EA FEB 2024
+DT Article
+PD JUN 2024
+PY 2024
+AB Bacterial infections at wound sites require more time for a fast and
+   efficient wound-healing process. Antibacterial methyl cellulose-based
+   hydrogel wound dressing can be an excellent option because it can show
+   antibacterial action, absorb wound exudates, and have a cooling and
+   soothing effect on the wound bed. The ultraviolet (UV) ray-assisted
+   semi-solid extrusion 3D printing technique was used to prepare 3D
+   printed construct into a high surface area mesh-like structure utilizing
+   UV radiation for photocrosslinking of hydrogel matrix in the presence of
+   Poly (ethylene glycol) Diacrylate. The prepared hydrogel was
+   characterized for contact angle, and rheological analysis before
+   semi-solid extrusion-based 3D printing. After optimization of printing
+   parameters, the 3D printed mesh was subjected to physicochemical
+   characterizations like dimensional analysis, swelling study, drug
+   content, in vitro drug release, and in vitro antimicrobial activity
+   study. A rheological analysis confirmed the viscosity, thixotropy, and
+   viscoelastic nature of prepared hydrogel. Drug release study showed
+   approximately 50 % release in 4 h, and >80 % drug release in 24 h. After
+   optimization of one batch, hydrogel polymerization was done by
+   functional group analysis followed by validation of thread thickness by
+   electron microscopy images and mechanical property assessment. The
+   3D-printed mesh was further evaluated for its in-vitro antibacterial
+   performance against Escherichia coli and Staphylococcus aureus. The area
+   of inhibition was one-fold more in Staphylococcus aureus and two-fold in
+   E. coli, ensuring diffusion of the drug from 3D printed mesh and killing
+   of bacteria. The work reported herein represents a universal platform to
+   generate multifunctional and customized hydrogels with various
+   functional substances for wound dressing applications.
+Z8 0
+ZB 1
+ZA 0
+ZR 0
+TC 7
+ZS 0
+Z9 9
+DA 2024-04-12
+UT WOS:001198068400001
+ER
+
+PT J
+AU Liu, Suihong
+   Hu, Qingxi
+   Shen, Zhipeng
+   Krishnan, Sasirekha
+   Zhang, Haiguang
+   Ramalingam, Murugan
+TI 3D printing of self-standing and vascular supportive multimaterial
+   hydrogel structures for organ engineering
+SO BIOTECHNOLOGY AND BIOENGINEERING
+VL 119
+IS 1
+BP 118
+EP 133
+DI 10.1002/bit.27954
+EA OCT 2021
+DT Article
+PD JAN 2022
+PY 2022
+AB Three dimensional printable formulation of self-standing and
+   vascular-supportive structures using multi-materials suitable for organ
+   engineering is of great importance and highly challengeable, but, it
+   could advance the 3D printing scenario from printable shape to
+   functional unit of human body. In this study, the authors report a 3D
+   printable formulation of such self-standing and vascular-supportive
+   structures using an in-house formulated multi-material combination of
+   albumen/alginate/gelatin-based hydrogel. The rheological properties and
+   relaxation behavior of hydrogels were analyzed before the printing
+   process. The suitability of the hydrogel in 3D printing of various
+   customizable and self-standing structures, including a human ear model,
+   was examined by extrusion-based 3D printing. The structural, mechanical,
+   and physicochemical properties of the printed scaffolds were studied
+   systematically. Results supported the 3D printability of the formulated
+   hydrogel with self-standing structures, which are customizable to a
+   specific need. In vitro cell experiment showed that the formulated
+   hydrogel has excellent biocompatibility and vascular supportive behavior
+   with the extent of endothelial sprout formation when tested with human
+   umbilical vein endothelial cells. In conclusion, the present study
+   demonstrated the suitability of the extrusion-based 3D printing
+   technique for manufacturing complex shapes and structures using
+   multi-materials with high fidelity, which have great potential in organ
+   engineering.
+ZB 13
+TC 31
+Z8 2
+ZR 0
+ZS 0
+ZA 0
+Z9 32
+DA 2021-10-24
+UT WOS:000707032600001
+PM 34617587
+ER
+
+PT J
+AU Krieghoff, Jan
+   Rost, Johannes
+   Kohn-Polster, Caroline
+   Mueller, Benno M.
+   Koenig, Andreas
+   Flath, Tobias
+   Schulz-Siegmund, Michaela
+   Schulze, Fritz-Peter
+   Hacker, Michael C.
+TI Extrusion-Printing of Multi-Channeled Two-Component Hydrogel Constructs
+   from Gelatinous Peptides and Anhydride-Containing Oligomers
+SO BIOMEDICINES
+VL 9
+IS 4
+AR 370
+DI 10.3390/biomedicines9040370
+DT Article
+PD APR 2021
+PY 2021
+AB The performance of artificial nerve guidance conduits (NGC) in
+   peripheral nerve regeneration can be improved by providing structures
+   with multiple small channels instead of a single wide lumen. 3D-printing
+   is a strategy to access such multi-channeled structures in a defined and
+   reproducible way. This study explores extrusion-based 3D-printing of
+   two-component hydrogels from a single cartridge printhead into
+   multi-channeled structures under aseptic conditions. The gels are based
+   on a platform of synthetic, anhydride-containing oligomers for
+   cross-linking of gelatinous peptides. Stable constructs with continuous
+   small channels and a variety of footprints and sizes were successfully
+   generated from formulations containing either an organic or inorganic
+   gelation base. The adjustability of the system was investigated by
+   varying the cross-linking oligomer and substituting the gelation bases
+   controlling the cross-linking kinetics. Formulations with organic
+   N-methyl-piperidin-3-ol and inorganic K2HPO4 yielded hydrogels with
+   comparable properties after manual processing and extrusion-based
+   3D-printing. The slower reaction kinetics of formulations with K2HPO4
+   can be beneficial for extending the time frame for printing. The
+   two-component hydrogels displayed both slow hydrolytic and
+   activity-dependent enzymatic degradability. Together with satisfying in
+   vitro cell proliferation data, these results indicate the suitability of
+   our cross-linked hydrogels as multi-channeled NGC for enhanced
+   peripheral nerve regeneration.
+TC 8
+Z8 0
+ZR 0
+ZA 0
+ZS 0
+ZB 1
+Z9 9
+DA 2021-05-11
+UT WOS:000642777900001
+PM 33916295
+ER
+
+PT J
+AU Garcia-Garcia, Ane
+   Goyoaga, Maialen
+   Nuno, Francisco
+   Lopes, Ana Catarina
+   Hernaez-Lavina, Estibaliz
+   Moreno-Benitez, Isabel
+   Vilas-Vilela, Jose Luis
+   Lanceros, Senentxu
+   Perez-Alvarez, Leyre
+TI Dynamic chitosan-hyaluronic acid hydrogels for extrusion printing:
+   Combined effects of polymer molecular weight and carbon nanofillers
+SO CARBOHYDRATE POLYMERS
+VL 379
+AR 124982
+DI 10.1016/j.carbpol.2026.124982
+EA MAY 2026
+DT Article
+PD MAY 1 2026
+PY 2026
+AB Despite the increasing interest on self-healing hydrogels in the
+   fabrication of customized scaffolds for tissue engineering applications,
+   their optimal printability is still a challenge due to the weak
+   mechanical stability of dynamic networks. This work presents the first
+   successful extrusion-based 3D-printing of N-succinyl chitosan (SCHI) and
+   oxidized hyaluronic acid (A-HA). The dynamic hydrogels based on imine
+   bonds formation between SCHI and A-HA were reinforced with graphene
+   oxide (GO), amino-functionalized GO (GO-NH2), carboxylfunctionalized
+   carbon nanotubes (CNT-COOH), and amino-functionalized CNTs (CNT-NH2) in
+   order to study their effect on the 3D-printability, mechanical,
+   rheological and self-healing properties of the gels. Compression tests,
+   strain sweeps tests and the geometry of the printed scaffolds shown that
+   non-aminolized GO and CNTs strengthen the networks, and improve
+   printability but cause a detrimental effect on the self-recovery
+   capability, unlike amino-functionalized fillers that enhance
+   self-repairing but weaken mechanical strength and printability. The
+   presence of the fillers also delays gelation, particularly in the case
+   of amino functionalized particles. However, electrochemical impedance
+   spectroscopy confirmed that the incorporation of the fillers did not
+   affect the electrical conductivity of the hydrogels. Besides, this study
+   analyses the role of the molecular weight of S-CHI units on the
+   aforementioned properties.
+ZB 0
+TC 1
+Z8 0
+ZS 0
+ZR 0
+ZA 0
+Z9 1
+DA 2026-02-11
+UT WOS:001680171300001
+PM 41713985
+ER
+
+PT J
+AU Cheng, Liang
+   Tang, Qianqian
+   Zhang, Yangyang
+   Cheng, Xiaoyong
+   Miao, Anqi
+   Su, Junjie
+   Wu, Shiyu
+   Niu, Fuzhou
+   Zhang, Lijiu
+   Duan, Yuping
+   Gao, Qian
+   Liu, Guangli
+   Yang, Runhuai
+TI Three-Dimensional Printed Multiresponsive Structures of Smart Hydrogel
+SO 3D PRINTING AND ADDITIVE MANUFACTURING
+VL 11
+IS 3
+BP 994
+EP 1007
+DI 10.1089/3dp.2022.0323
+EA MAR 2023
+DT Article
+PD JUN 1 2024
+PY 2024
+AB Hydrogels, as soft smart materials, have been widely used in the
+   manufacturing of responsive biomedical structures. The manufacturing
+   process of smart hydrogels is critical for their application; however,
+   the production efficiency and precision of the extrusion-based 3D
+   printing method for the fabrication of responsive structures of
+   gelatin-based hydrogels have not been extensively studied. In this
+   study, a gelatin-based shape memory hydrogel was designed and prepared
+   with the addition of sodium alginate, tannic acid, and sodium iron
+   ethylene diamine tetra acetic acid to improve its mechanical strength
+   and photothermal properties. The printability of the hydrogel based on
+   extrusion-based 3D printing was studied under different mixture ratios
+   of hydrogel components. The appropriate printing parameters and formulas
+   of the hydrogel were investigated to determine the structural strength
+   of printing structures. Furthermore, the shape memory properties of
+   printed structures under different printing conditions were studied. The
+   biomedical applications of the shape memory behavior of printed
+   structures were explored. The proposed hydrogels and manufacturing
+   process allow the realization of 3D printed shape memory smart hydrogel
+   structures and provide details and solutions for the design and
+   integration of multifunctional hydrogels.
+ZB 1
+TC 5
+ZR 0
+Z8 0
+ZA 0
+ZS 0
+Z9 5
+DA 2023-04-03
+UT WOS:000949342400001
+PM 40979165
+ER
+
+PT J
+AU Dutta, Sayan Deb
+   Ganguly, Keya
+   Randhawa, Aayushi
+   Patil, Tejal, V
+   Patel, Dinesh K.
+   Lim, Ki-Taek
+TI Electrically stimulated 3D bioprinting of gelatin-polypyrrole hydrogel
+   with dynamic semi-IPN network induces osteogenesis via collective
+   signaling and immunopolarization
+SO BIOMATERIALS
+VL 294
+AR 121999
+DI 10.1016/j.biomaterials.2023.121999
+EA JAN 2023
+DT Article
+PD MAR 2023
+PY 2023
+AB In recent years, three-dimensional (3D) bioprinting of conductive
+   hydrogels has made significant progress in the fabrication of
+   high-resolution biomimetic structures with gradual complexity. However,
+   the lack of an effective cross-linking strategy, ideal shear-thinning,
+   appropriate yield strength, and higher print fidelity with excellent
+   biofunctionality remains a challenge for developing cell-laden
+   constructs, hindering the progress of extrusion -based 3D printing of
+   conductive polymers. In this study, a highly stable and conductive
+   bioink was developed based on polypyrrole-grafted gelatin methacryloyl
+   (GelMA-PPy) with a triple cross-linking (thermo-photo-ioni-cally)
+   strategy for direct ink writing-based 3D printing applications. The
+   triple-cross-linked hydrogel with dy-namic semi-inner penetrating
+   polymer network (semi-IPN) displayed excellent shear-thinning
+   properties, with improved shape fidelity and structural stability during
+   3D printing. The as-fabricated hydrogel ink also exhibited "plug-like
+   non-Newtonian" flow behavior with minimal disturbance. The bioprinted
+   GelMA-PPy-Fe hydrogel showed higher cytocompatibility (93%) of human
+   bone mesenchymal stem cells (hBMSCs) under microcurrent stimulation (250
+   mV/20 min/day). Moreover, the self-supporting and tunable mechanical
+   properties of the GelMA-PPy bioink allowed 3D printing of
+   high-resolution biological architectures. As a proof of concept, we
+   printed a full-thickness rat bone model to demonstrate the structural
+   stability. Transcriptomic analysis revealed that the 3D bioprinted
+   hBMSCs highly expressed gene hallmarks for NOTCH/mitogen-activated
+   protein kinase (MAPK)/SMAD signaling while down-regulating the
+   Wnt/beta-Catenin and epigenetic signaling pathways during osteogenic
+   differentiation for up to 7 days. These results suggest that the
+   developed GelMA-PPy bioink is highly stable and non-toxic to hBMSCs and
+   can serve as a promising platform for bone tissue engineering
+   applications.
+Z8 6
+ZA 0
+ZS 0
+ZB 27
+TC 72
+ZR 0
+Z9 77
+DA 2023-03-02
+UT WOS:000926095300001
+PM 36669301
+ER
+
+PT J
+AU Landau, Shira
+   Kieda, Jennifer
+   Khosravi, Ramak
+   Okhovatian, Sargol
+   Ramsay, Kaitlyn
+   Liu, Chuan
+   Shakeri, Amid
+   Zhao, Yimu
+   Shen, Karen
+   Bar-Am, Orit
+   Levenberg, Shulamit
+   Tsai, Scott
+   Radisic, Milica
+TI Cell driven elastomeric particle packing in composite bioinks for
+   engineering and implantation of stable 3D printed structures
+SO BIOACTIVE MATERIALS
+VL 44
+BP 411
+EP 427
+DI 10.1016/j.bioactmat.2024.10.008
+DT Article
+PD FEB 2025
+PY 2025
+AB Geometric and structural integrity often deteriorate in 3D printed
+   cell-laden constructs over time due to cellular compaction and hydrogel
+   shrinkage. This study introduces a new approach that synergizes the
+   advantages of cell compatibility of biological hydrogels and mechanical
+   stability of elastomeric polymers for structure fidelity maintenance
+   upon stereolithography and extrusion 3D printing. Enabling this advance
+   is the composite bioink, formulated by integrating elastomeric
+   microparticles from poly(octamethylene maleate (anhydride) citrate)
+   (POMaC) into biologically derived hydrogels (fibrin, gelatin
+   methacryloyl (GelMA), and alginate). The composite bioink enhanced the
+   elasticity and plasticity of the 3D printed constructs, effectively
+   mitigating tissue compaction and swelling. It exhibited a low shear
+   modulus and a rapid crosslinking time, along with a high ultimate
+   compressive strength and resistance to deformation from cellular forces
+   and physical handling; this was attributed to packing and stress
+   dissipation of elastomeric particles, which was confirmed via
+   mathematical modelling. Enhanced functional assembly and stability of
+   human iPSC-derived cardiac tissues and primary vasculature proved the
+   utility of the composite bioink in tissue engineering. In vivo
+   implantation studies revealed that constructs containing POMaC particles
+   exhibited improved resilience against host tissue stress, enhanced
+   angiogenesis, and infiltration of pro-reparative macrophages.
+Z8 1
+ZA 0
+ZS 0
+ZR 0
+ZB 2
+TC 5
+Z9 6
+DA 2024-11-26
+UT WOS:001359081800001
+PM 39525804
+ER
+
+PT J
+AU Oh, Kyung-Lim
+   Park, Suk-Hee
+TI Autonomous process set-up with Bayesian optimization for high shape
+   fidelity in hydrogel-based 3D printing
+SO JOURNAL OF INTELLIGENT MANUFACTURING
+DI 10.1007/s10845-026-02804-8
+EA FEB 2026
+DT Article; Early Access
+PY 2026
+AB In extrusion-based 3D printing, particularly with challenging materials,
+   optimizing printing parameters is crucial for improving print quality.
+   Hydrogels, characterized by viscoelasticity and shear-thinning behavior,
+   present significant challenges in extrusion control. To address these
+   challenges, this study proposes a Bayesian optimization (BO) framework
+   to autonomously optimize printing parameters-pre-loading, nozzle
+   movement speed, and extrusion rate-and improve process efficiency with
+   print stability. Due to the complexity of the extrusion process,
+   experimental data were used instead of physical models or simulations.
+   Preliminary experiments identified key defects such as infill void and
+   tail leakage, which were quantified using image preprocessing and custom
+   scoring methods. BO was applied to iteratively refine printing
+   parameters through an autonomous setup, enabling rapid convergence
+   toward the optimal settings. The system efficiently optimized parameters
+   within 10 iterations across different sizes, shapes, and material
+   concentrations. Furthermore, the optimized in-plane parameters were
+   successfully extended to 3D structures using a layer-by-layer deposition
+   approach. This framework provides a robust and efficient solution for
+   improving the print quality in complex materials like hydrogels,
+   ensuring high precision and overall process stability in extrusion-based
+   3D printing.
+Z8 0
+TC 1
+ZA 0
+ZS 0
+ZB 0
+ZR 0
+Z9 1
+DA 2026-02-17
+UT WOS:001689328600001
+ER
+
+PT J
+AU Steiner, Richard C.
+   Buchen, Jack T.
+   Phillips, Evan R.
+   Fellin, Christopher R.
+   Yuan, Xiaoning
+   Jariwala, Shailly H.
+TI FRESH extrusion 3D printing of type-1 collagen hydrogels
+   photocrosslinked using ruthenium
+SO PLOS ONE
+VL 20
+IS 1
+AR e0317350
+DI 10.1371/journal.pone.0317350
+DT Article
+PD JAN 10 2025
+PY 2025
+AB The extrusion bioprinting of collagen material has many applications
+   relevant to tissue engineering and regenerative medicine. Freeform
+   Reversible Embedding of Suspended Hydrogels (FRESH) technology is
+   capable of 3D printing collagen material with the specifications and
+   details needed for precise tissue guidance, a crucial requirement for
+   effective tissue repair. While FRESH has shown repeated success and
+   reliability for extrusion printing, the mechanical properties of
+   completed collagen prints can be improved further by post-print
+   crosslinking methodologies. Photoinitiator-based crosslinking methods
+   are simple and have proven effective in strengthening protein-based
+   materials. The ruthenium and sodium persulfate photoinitiator system
+   (Ru(bpy)3/SPS) has been suggested as an effective crosslinking method
+   for collagen materials. Herein, we describe the procedure our group has
+   developed to combine extrusion-based 3D printing of type-1 collagen
+   using FRESH technology with Ru(bpy)3/SPS photoinitiated crosslinking
+   methods to improve the strength and stability of 3D printed collagen
+   structures. Mechanical testing and cell biocompatibility assessments
+   were performed to investigate the impact of Ru(bpy)3/SPS photoinitiated
+   crosslinking and highlight the potential limitations of this method.
+   These results demonstrate a significant improvement in the compressive
+   strength of type-1 collagen samples as the Ru(bpy)3/SPS concentration
+   increases. Additionally, type-1 collagen samples crosslinked with up to
+   1/10 mM Ru(bpy)3/SPS support PC12 cell viability over a period of 7
+   days. The primary limitations that were observed and described in detail
+   in this protocol are: the FRESH slurry preparation, printing
+   environment, extrusion printer hardware, and quality of the ruthenium
+   reagent.
+TC 4
+ZB 2
+ZR 0
+Z8 0
+ZS 0
+ZA 0
+Z9 4
+DA 2025-01-19
+UT WOS:001396023200042
+PM 39792905
+ER
+
+PT J
+AU Shin, Woohyeon
+   Kim, Jun Seop
+   Kim, Heesung
+   Choi, Hui Ju
+   Lee, Hee Jung
+   Um, Moon Kwang
+   Choi, Moon Kee
+   Chung, Kyeongwoon
+TI Material Design for 3D Multifunctional Hydrogel Structure Preparation
+SO MACROMOLECULAR MATERIALS AND ENGINEERING
+VL 306
+IS 5
+AR 2100007
+DI 10.1002/mame.202100007
+EA MAR 2021
+DT Article
+PD MAY 2021
+PY 2021
+AB Hydrogels are recognized as one of the most promising materials for
+   e-skin devices because of their unique applicable functionalities such
+   as flexibility, stretchability, biocompatibility, and conductivity.
+   Beyond the excellent sensing functionalities, the e-skin devices further
+   need to secure a target-oriented 3D structure to be applied onto various
+   body parts having complex 3D shapes. However, most e-skin devices are
+   still fabricated in simple 2D film-type devices, and it is an intriguing
+   issue to fabricate complex 3D e-skin devices resembling target body
+   parts via 3D printing. Here, a material design guideline is provided to
+   prepare multifunctional hydrogels and their target-oriented 3D
+   structures based on extrusion-based 3D printing. The material design
+   parameters to realize target-oriented 3D structures via 3D printing are
+   systematically derived from the correlation between material design of
+   hydrogels and their gelation characteristics, rheological properties,
+   and 3D printing processability for extrusion-based 3D printing. Based on
+   the suggested material design window, ion conductive self-healable
+   hydrogels are designed and successfully applied to extrusion-based 3D
+   printing to realize various 3D shapes.
+ZB 1
+Z8 1
+ZS 0
+ZR 0
+ZA 0
+TC 7
+Z9 9
+DA 2021-03-31
+UT WOS:000632780000001
+ER
+
+PT J
+AU Tytgat, Liesbeth
+   Van Damme, Lana
+   Arevalo, Maria del Pilar Ortega
+   Declercq, Heidi
+   Thienpont, Hugo
+   Otteveare, Heidi
+   Blondeel, Phillip
+   Dubruel, Peter
+   Van Vlierberghe, Sandra
+TI Extrusion-based 3D printing of photo-crosslinkable gelatin and
+   κ-carrageenan hydrogel blends for adipose tissue regeneration
+SO INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES
+VL 140
+BP 929
+EP 938
+DI 10.1016/j.ijbiomac.2019.08.124
+DT Article
+PD NOV 1 2019
+PY 2019
+AB Current soft tissue repair techniques for women with breast cancer
+   remain associated with several drawbacks including surgical
+   complications and a high resorption rate for lipofilling techniques.
+   Hence, the need to develop improved adipose tissue reconstruction
+   strategies. Additive manufacturing can be a promising tool towards the
+   development of patient-specific scaffolds which are able to support
+   adipose tissue engineering. In the present work, scaffolds composed of
+   both methacrylamide-modified gelatin (Gel-MA) and methacrylated
+   kappa-carrageenan (Car-MA), i.e. hydrogel blends, were developed using
+   extrusion-based 3D printing in order to establish a close resemblance to
+   the native extracellular matrix. The hydrogel blends were benchmarked to
+   scaffolds constituting of only Gel-MA. Our results indicate that both
+   types of scaffolds remain stable over time (21 days), are able to absorb
+   large amounts of water and exhibit mechanical properties comparable to
+   those of native breast tissue (2 kPa). Furthermore, a similar cell
+   viability (> 90%) and proliferation rate after 14 days was obtained for
+   adipose tissue-derived stem cells (ASCs) upon seeding onto both types of
+   scaffolds. Additionally, the ASCs were able to differentiate into the
+   adipogenic lineage on the hydrogel blend scaffolds, although their
+   differentiation potential was lower compared to that of ASCs seeded onto
+   the Gel-MA scaffolds. (C) 2019 Elsevier B.V. All rights reserved.
+ZA 0
+TC 97
+ZB 49
+ZR 0
+ZS 1
+Z8 4
+Z9 113
+DA 2020-02-05
+UT WOS:000501656200099
+PM 31422191
+ER
+
+PT J
+AU Mazzoli, Alida
+   Greco, Stefania
+   Luzi, Francesca
+   Evangelisti, Maria Caterina
+   Gonzalez, Abel Dumenigo
+   Corinaldesi, Valeria
+   Caragiuli, Manila
+   Rallini, Marco
+   Puglia, Debora
+   Cinti, Saverio
+   Moretti, Paolo
+   Torre, Luigi
+   Ciarmela, Pasquapina
+TI 3D-Printed Alginate-Based Hydrogels with Appropriate Rheological
+   Properties and Efficient Development of Cell Spheroids
+SO POLYMERS
+VL 17
+IS 13
+AR 1730
+DI 10.3390/polym17131730
+DT Article
+PD JUN 21 2025
+PY 2025
+AB In the last years, considerable innovation has been made regarding
+   bioprinting, particularly in the development of cell-loaded hydrogels.
+   The specific properties of the bioinks are crucial for printing an
+   adequate cell-laden hydrogel structure. In this research, we aimed to
+   develop a 3D-printable hydrogel using a natural biocompatible polymer.
+   The process is based on the use of sodium alginate subjected to calcium
+   ion cross-linking for immediate stiffness after printing. Using the
+   Cellink INKREDIBLE+ printer (Cellink Inc., Goteborg, Sweden), 3D
+   structures were successfully produced. The developed bioink exhibited a
+   viscosity suitable for extrusion printing while ensuring its structural
+   integrity at the same time. Next, 3D spheroids developed by using
+   bioinks were morphologically characterized by using light, a fluorescent
+   microscope, and field emission scanning electron microscopy (FESEM). In
+   conclusion, the properties of the construct obtained using the
+   lab-formulated biocompatible polymer hydrogel suggest its potential use
+   as a framework for three-dimensional cell culture, with possible
+   applications in both fields of research and regenerative medicine.
+ZA 0
+ZR 0
+ZS 0
+ZB 1
+Z8 0
+TC 2
+Z9 2
+DA 2025-07-16
+UT WOS:001525943500001
+PM 40647741
+ER
+
+PT J
+AU Mai, Van Than
+   Chatelin, Robin
+   Courtial, Edwin-Joffrey
+   Boulocher, Caroline
+   Rieger, Romain
+TI Numerical modeling of hydrogel scaffold anisotropy during
+   extrusion-based 3D printing for tissue engineering
+SO COMPUTER METHODS IN BIOMECHANICS AND BIOMEDICAL ENGINEERING
+DI 10.1080/10255842.2024.2448557
+EA DEC 2024
+DT Article; Early Access
+PY 2024
+AB Extrusion-based 3D printing is a widely utilized tool in tissue
+   engineering, offering precise 3D control of bioinks to construct
+   organ-sized biomaterial objects with hierarchically organized
+   cellularized scaffolds. Topological properties in flowing polymers are
+   determined by macromolecule conformation, namely orientation and stretch
+   degree. We utilized the micro-macro approach to describe hydrogel
+   macromolecule orientation during extrusion, offering a two-scale fluid
+   behavior description. Results show that shear rate significantly drives
+   alignment, while the interaction coefficient (Ci)captures particle
+   interactions. This approach provides an initial but robust framework to
+   model scaffold anisotropy, enabling optimization of the extrusion
+   process while maintaining computational feasibility.
+ZA 0
+ZB 0
+ZR 0
+ZS 0
+TC 3
+Z8 0
+Z9 3
+DA 2025-01-07
+UT WOS:001388598200001
+PM 39745192
+ER
+
+PT J
+AU Steiner, R. C.
+   Buchen, J. T.
+   Phillips, E. R.
+   Fellin, C. R.
+   Yuan, X.
+   Jariwala, S. H.
+TI FRESH extrusion 3D printing of type-1 collagen hydrogels
+   photocrosslinked using ruthenium (vol 20, e0317350, 2025)
+SO PLOS ONE
+VL 20
+IS 6
+AR e0326622
+DI 10.1371/journal.pone.0326622
+DT Correction
+PD 2025
+PY 2025
+ZA 0
+Z8 0
+ZS 0
+ZB 0
+ZR 0
+TC 0
+Z9 0
+DA 2025-07-03
+UT WOS:001518431400024
+ER
+
+PT J
+AU Gospodinova, Antonina
+   Nankov, Vladislav
+   Tomov, Slavcho
+   Redzheb, Murad
+   Petrov, Petar D.
+TI Extrusion bioprinting of hydroxyethylcellulose-based bioink for cervical
+   tumor model
+SO CARBOHYDRATE POLYMERS
+VL 260
+AR 117793
+DI 10.1016/j.carbpol.2021.117793
+EA FEB 2021
+DT Article
+PD MAY 15 2021
+PY 2021
+AB The present study demonstrates the extrusion printing of highly viscous
+   and thixotropic hydroxyethylcellulose-based bioinks blended with various
+   concentrations of sodium alginate (SA) and embedded with HeLa cells. The
+   cell viability is shown to be inversely proportional to the relative SA
+   content and can be as high as 81.5 % following one day of incubation.
+   Furthermore, the biocompatibility of the hydrogel matrix supports cell
+   pro-liferation resulting in an order of magnitude larger number of cells
+   after a 7-day incubation. The cell viability is negatively affected
+   mostly by the extrusion printing itself with some cell death occurring
+   during their embedding in the hydrogels. After embedding the HeLa cells
+   in the blends containing 1 and 2.5 % SA, the cell viability is not
+   significantly affected by the residence time of up to 90 min before the
+   bioink extrusion. The printed constructs can be utilized as a cervical
+   tumor model.
+Z8 1
+ZS 0
+ZB 19
+ZA 0
+TC 38
+ZR 0
+Z9 42
+DA 2021-04-08
+UT WOS:000629284300001
+PM 33712141
+ER
+
+PT J
+AU Munoz-Perez, Elena
+   Perez-Valle, Arantza
+   Igartua, Manoli
+   Santos-Vizcaino, Edorta
+   Hernandez, Rosa Maria
+TI High resolution and fidelity 3D printing of Laponite and alginate ink
+   hydrogels for tunable biomedical applications
+SO BIOMATERIALS ADVANCES
+VL 149
+AR 213414
+DI 10.1016/j.bioadv.2023.213414
+EA APR 2023
+DT Article
+PD JUN 2023
+PY 2023
+AB The formulation of hydrogels that meet the necessary flow
+   characteristics for their extrusion-based 3D printing while providing
+   good printability, resolution, accuracy and stability, requires long
+   development processes. This work presents the technological development
+   of a hydrogel-based ink of Laponite and alginate and evaluates its
+   printing capacity. As a novelty, this article reports a standardizable
+   protocol to quantitatively define the best printing parameters for the
+   development of novel inks, providing new printability evaluation
+   parameters such as the Printing Accuracy Escalation Index. As a result,
+   this research develops a printable Laponite-Alginate hydrogel that
+   presents printability characteristics. This ink is employed for the
+   reproducible manufacture of 3D printed scaffolds with versatile and
+   complex straight or curved printing patterns for a better adaptation to
+   different final applications. Obtained constructs prove to be stable
+   over time thanks to the optimization of a curing process. In addition,
+   the study of the swelling and degradation behavior of the Laponite and
+   alginate 3D printed scaffolds in different culture media allows the
+   prediction of their behavior in future in vitro or in vivo developments.
+   Finally, this study demonstrates the absence of cytotoxicity of the
+   printed formulations, hence, setting the stage for their use in the
+   field of biomedicine.
+Z8 1
+TC 26
+ZA 0
+ZB 13
+ZS 0
+ZR 0
+Z9 29
+DA 2023-06-16
+UT WOS:001002023000001
+PM 37031611
+ER
+
+PT J
+AU Musilova, Lenka
+   Achbergerova, Eva
+   Vitkova, Lenka
+   Kolarik, Roman
+   Martinkova, Martina
+   Minarik, Antonin
+   Mracek, Ales
+   Humpolicek, Petr
+   Pecha, Jiri
+TI Cross-Linked Gelatine by Modified Dextran as a Potential Bioink Prepared
+   by a Simple and Non-Toxic Process
+SO POLYMERS
+VL 14
+IS 3
+AR 391
+DI 10.3390/polym14030391
+DT Article
+PD FEB 2022
+PY 2022
+AB Essential features of well-designed materials intended for 3D
+   bioprinting via microextrusion are the appropriate rheological behavior
+   and cell-friendly environment. Despite the rapid development, few
+   materials are utilizable as bioinks. The aim of our work was to design a
+   novel cytocompatible material facilitating extrusion-based 3D printing
+   while maintaining a relatively simple and straightforward preparation
+   process without the need for harsh chemicals or radiation. Specifically,
+   hydrogels were prepared from gelatines coming from three sources-bovine,
+   rabbit, and chicken-cross-linked by dextran polyaldehyde. The influence
+   of dextran concentration on the properties of hydrogels was studied.
+   Rheological measurements not only confirmed the strong shear-thinning
+   behavior of prepared inks but were also used for capturing cross-linking
+   reaction kinetics and demonstrated quick achievement of gelation point
+   (in most cases < 3 min). Their viscoelastic properties allowed
+   satisfactory extrusion, forming a self-supported multi-layered uniformly
+   porous structure. All gelatin-based hydrogels were non-cytototoxic.
+   Homogeneous cells distribution within the printed scaffold was confirmed
+   by fluorescence confocal microscopy. In addition, no disruption of cells
+   structure was observed. The results demonstrate the great potential of
+   the presented hydrogels for applications related to 3D bioprinting.
+Z8 0
+ZS 0
+ZR 0
+ZA 0
+TC 13
+ZB 5
+Z9 13
+DA 2022-02-26
+UT WOS:000754557300001
+PM 35160381
+ER
+
+PT J
+AU Ramezani, Hamed
+   Mirjamali, Seyyed Mohammad
+   He, Yong
+TI Simulations of Extrusion 3D Printing of Chitosan Hydrogels
+SO APPLIED SCIENCES-BASEL
+VL 12
+IS 15
+AR 7530
+DI 10.3390/app12157530
+DT Article
+PD AUG 2022
+PY 2022
+AB Extrusion-based three-dimensional (3D) printing has recently become a
+   major field that provides significant benefits, as it is principally
+   employed to fabricate 3D scaffolds, exploiting soft biomaterials. The 3D
+   printing hydrogel-based ink requires crucial properties, such as
+   printability and printing fidelity to fabricate the appropriate
+   structure. However, it typically uses trial and error techniques to
+   achieve a three-dimensional structure, which wastes material and time.
+   This study employed multiphysics simulation to predicate the potential
+   printability of chitosan hydrogel as a desirable biomaterial used in
+   tissue engineering. The flow was presumed to be laminar and two-phased
+   in the simulations. Furthermore, the impact of different velocities and
+   viscosities in extrusion-based chitosan 3D printing was investigated.
+   Moreover, the model validation of the printed chitosan hydrogel was
+   investigated to confirm the simulation outcomes for high-quality
+   printing. The effect of different printing settings was studied during
+   the experimental test. The results obtained from the simulation and
+   experiments provide information for deciding the optimum parameters for
+   printing chitosan-based ink with high quality.
+ZS 0
+ZA 0
+TC 16
+Z8 0
+ZR 0
+ZB 4
+Z9 17
+DA 2022-08-24
+UT WOS:000839377800001
+ER
+
+PT J
+AU Han, Chenyang
+   Wang, Xinyi
+   Ni, Zhongjin
+   Ni, Yihua
+   Huan, Weiwei
+   Lv, Yan
+   Bai, Shuyang
+TI Effects of nanocellulose on Alginate/Gelatin Bio-inks for
+   Extrusion-based 3D Printing
+SO BIORESOURCES
+VL 15
+IS 4
+BP 7357
+EP 7373
+DI 10.15376/biores.15.4.7357-7373
+DT Article
+PD NOV 2020
+PY 2020
+AB Cellulose nanofibers (NFC) have attracted special attention in the field
+   of extrusion-based three-dimensional (3D) bioprinting due to their good
+   biocompatibility, excellent mechanical properties, and outstanding
+   shearthinning property. In this study, by mixing cellulose nanofibers
+   suspension with sodium alginate (SA) and gelatin (GEL) solution, five
+   groups of composite bio-inks with different NFC concentrations were
+   prepared. The effects of NFC on the performance of the SA/GEL matrix
+   hydrogels were analyzed by morphological observation, rheological
+   property testing, mechanical property testing, swelling property
+   testing, and printability analysis. The rheological results showed that
+   the addition of NFC noticeably increased the viscosity of biological
+   inks with low shear rates; therefore, the printed scaffolds maintained
+   their structure better during the 3D printing process. After
+   crosslinking with calcium chloride (CaCl2), the fidelity of the
+   NFC/SA/GEL composite hydrogel structure was better than that of the
+   SA/GEL hydrogel. Moreover, the structural properties were strengthened,
+   and the mechanical stabilities of the composite hydrogels improved when
+   NFC was added. Therefore, this study provided an easy way to improve the
+   printability of extrusion-based 3D printing and the potential use of
+   nanocellulose.
+ZS 0
+ZB 9
+ZA 0
+Z8 0
+TC 34
+ZR 0
+Z9 36
+DA 2020-12-10
+UT WOS:000583802900007
+ER
+
+PT J
+AU Wan, Tingting
+   Fan, Penghui
+   Zhang, Mengfan
+   Shi, Kai
+   Chen, Xiao
+   Yang, Hongjun
+   Liu, Xin
+   Xu, Weilin
+   Zhou, Yingshan
+TI Multiple Crosslinking Hyaluronic Acid Hydrogels with Improved Strength
+   and 3D Printability
+SO ACS APPLIED BIO MATERIALS
+VL 5
+IS 1
+BP 334
+EP 343
+DI 10.1021/acsabm.1c01141
+EA DEC 2021
+DT Article
+PD JAN 17 2022
+PY 2022
+AB Hyaluronic acid (HA) hydrogel is preferred for biomedicine applications,
+   as it possesses biodegradability, biocompatibility, and cell-regulated
+   capacity as well as high hydration nature similar to the native
+   extracellular matrix. However, HA hydrogel fabricated via a 3D printing
+   technique often faces poor printing properties. In this study, maleiated
+   sodium hyaluronate (MHA) with a high substituted degree of the acrylate
+   group (i.e., 2.27) and thiolated sodium hyaluronate (SHHA) were
+   synthesized. By blending these modified HAs, the MHA/SHHA hydrogels were
+   prepared via pre-crosslinking through thiol-acrylate Michael addition
+   and subsequently covalent crosslinking using thiol-acrylate and
+   acrylate-acrylate photopolymerization mechanisms. Rheological
+   properties, swelling behaviors, and mechanical properties can be
+   modulated by altering the molar ratio of the thiol group and acrylate
+   group. The results showed that the MHA/SHHA hydrogel precursors have
+   rapidly gelling capacity and improved compressive strength. Based on
+   these results, high-resolution hydrogel scaffolds with good structural
+   stability were prepared by extrusion-based 3D printing. This HA hydrogel
+   is cytocompatible and capable of supporting adherence of L929 cells,
+   indicating its great potential for tissue engineering scaffolds.
+ZS 0
+ZB 21
+TC 44
+ZR 0
+Z8 1
+ZA 0
+Z9 50
+DA 2022-01-07
+UT WOS:000736551300001
+PM 35014821
+ER
+
+PT J
+AU Mahran, Alaa
+   OEzliseli, Ezgi
+   Wang, Qingbo
+   OEzliseli, Ilayda
+   Bhadane, Rajendra
+   Xu, Chunlin
+   Wang, Xiaoju
+   Rosenholm, Jessica M.
+TI Semi-solid 3D printing of mesoporous silica nanoparticle-incorporated
+   xeno-free nanomaterial hydrogels for protein delivery
+SO NANO SELECT
+VL 4
+IS 11-12
+BP 598
+EP 614
+DI 10.1002/nano.202300097
+DT Article
+PD DEC 2023
+PY 2023
+AB Multifunctional biomaterial inks are in high demand for adapting
+   hydrogels in biomedical applications through three-dimensional (3D)
+   printing. Our previously developed xeno-free system consisting of
+   anionic cellulose nanofibers (T-CNF) and methacrylated
+   galactoglucomannan (GGMMA) as a photo(bio)polymer provides
+   high-performance ink fidelity in extrusion-based 3D printing. The fusion
+   between nanoparticles and this biomaterial-ink system is a promising yet
+   challenging avenue worth exploring, due to the colloidal stability of
+   T-CNF being sensitive to electrostatic interactions. Mesoporous silica
+   nanoparticles (MSNs), with their robust ceramic matrix and fine-tunable
+   surface chemistries, are well-established nanocarriers for different
+   biologicals. Here, we fabricated MSNs with different surface
+   modifications resulting in a net surface charge ranging from highly
+   negative to highly positive to develop printable MSNs-laden
+   nanocomposite biomaterial inks. We utilized rheology as a comprehensive
+   tool to address the matrix interactions with differently surface-charged
+   MSNs. Fluorescently labeled bovine serum albumin (FITC-BSA) was used as
+   a model protein for MSN loading, whereby negatively or neutral-charged
+   MSNs were found suitable to formulate FITC-BSA-loaded biomaterial inks
+   of T-CNF/GGMMA. Depending on the particles' surface charge, FITC-BSA
+   showed different release profiles and preserved its stability after
+   release. Lastly, the proof-of-concept to deliver large-sized biological
+   cargo with MSN-laden nanocomposite biomaterial inks was established via
+   the 3D printing technique.
+ZB 3
+TC 4
+ZR 0
+ZA 0
+Z8 0
+ZS 0
+Z9 4
+DA 2024-03-18
+UT WOS:001176776000004
+ER
+
+PT J
+AU Li, Qi
+   Zhang, Bin
+   Xue, Qian
+   Zhao, Chunxiao
+   Luo, Yichen
+   Zhou, Hongzhao
+   Ma, Liang
+   Yang, Huayong
+   Bai, Dapeng
+TI A Systematic Thermal Analysis for Accurately Predicting the Extrusion
+   Printability of Alginate-Gelatin-Based Hydrogel Bioinks
+SO INTERNATIONAL JOURNAL OF BIOPRINTING
+VL 7
+IS 3
+BP 108
+EP 123
+DI 10.18063/ijb.v7i3.394
+DT Article
+PD 2021
+PY 2021
+AB Three-dimensional (3D) bioprinting has significant potential for
+   addressing the global problem of organ shortages. Extrusion printing is
+   a versatile 3D bioprinting technique, but its low accuracy currently
+   limits the solution. This lack of precision is attributed largely to the
+   complex thermal and dynamic properties of bioinks and makes it difficult
+   to provide accurate estimations of the printed results. It is necessary
+   to understand the relationship between printing temperature and
+   materials' printability to address this issue. This paper proposes a
+   quantitative thermal model incorporating a system's printing
+   temperatures (syringe, ambient, and bioink) to facilitate accurate
+   estimations of the printing outcomes. A physical model was established
+   to reveal the relationship between temperature, pressure, and velocity
+   in guiding the printing of sodium alginate-gelatin composite hydrogel (a
+   popular bioink) to optimize its extrusion-based printability. The model
+   considered the phenomenon of bioink die swells after extrusion. A series
+   of extrusion experiments confirmed that the proposed model offers
+   enhanced printing outcome estimations compared with conventional models.
+   Two types of nozzles (32- and 23-gauge) were used to print several sets
+   of lines with a linewidth step of 50 mu m by regulating the extrudate's
+   temperature, pressure, and velocity separately. The study confirmed the
+   potential for establishing a reasonable, accurate open-loop linewidth
+   control based on the proposed optimization method to expand the
+   application of extrusion-based bioprinting further.
+Z8 1
+ZB 10
+TC 28
+ZS 0
+ZA 0
+ZR 0
+Z9 33
+DA 2021-07-17
+UT WOS:000669785400009
+PM 34286156
+ER
+
+PT J
+AU Das, Soumitra
+   Jegadeesan, Jeyapriya Thimukonda
+   Basu, Bikramjit
+TI Advancing Peripheral Nerve Regeneration: 3D Bioprinting of GelMA-Based
+   Cell-Laden Electroactive Bioinks for Nerve Conduits
+SO ACS BIOMATERIALS SCIENCE & ENGINEERING
+VL 10
+IS 3
+BP 1620
+EP 1645
+DI 10.1021/acsbiomaterials.3c01226
+EA FEB 2024
+DT Article
+PD FEB 12 2024
+PY 2024
+AB Peripheral nerve injuries often result in substantial impairment of the
+   neurostimulatory organs. While the autograft is still largely used as
+   the "gold standard" clinical treatment option, nerve guidance conduits
+   (NGCs) are currently considered a promising approach for promoting
+   peripheral nerve regeneration. While several attempts have been made to
+   construct NGCs using various biomaterial combinations, a comprehensive
+   exploration of the process science associated with three-dimensional
+   (3D) extrusion printing of NGCs with clinically relevant sizes (length:
+   20 mm; diameter: 2-8 mm), while focusing on tunable buildability using
+   electroactive biomaterial inks, remains unexplored. In addressing this
+   gap, we present here the results of the viscoelastic properties of a
+   range of a multifunctional gelatin methacrylate (GelMA)/poly(ethylene
+   glycol) diacrylate (PEGDA)/carbon nanofiber (CNF)/gellan gum (GG)
+   hydrogel bioink formulations and printability assessment using
+   experiments and quantitative models. Our results clearly established the
+   positive impact of the gellan gum on the enhancement of the rheological
+   properties. Interestingly, the strategic incorporation of PEGDA as a
+   secondary cross-linker led to a remarkable enhancement in the strength
+   and modulus by 3 and 8-fold, respectively. Moreover, conductive CNF
+   addition resulted in a 4-fold improvement in measured electrical
+   conductivity. The use of four-component electroactive biomaterial ink
+   allowed us to obtain high neural cell viability in 3D bioprinted
+   constructs. While the conventionally cast scaffolds can support the
+   differentiation of neuro-2a cells, the most important result has been
+   the excellent cell viability of neural cells in 3D encapsulated
+   structures. Taken together, our findings demonstrate the potential of 3D
+   bioprinting and multimodal biophysical cues in developing functional yet
+   critical-sized nerve conduits for peripheral nerve tissue regeneration.
+TC 36
+ZA 0
+ZR 0
+Z8 1
+ZS 0
+ZB 15
+Z9 39
+DA 2024-03-02
+UT WOS:001164535500001
+PM 38345020
+ER
+
+PT J
+AU Zhang, Tao
+   Zhao, Wei
+   Xiahou, Zijie
+   Wang, Xingwang
+   Zhang, Kunxi
+   Yin, Jingbo
+TI Bioink design for extrusion-based bioprinting
+SO APPLIED MATERIALS TODAY
+VL 25
+AR 101227
+DI 10.1016/j.apmt.2021.101227
+EA OCT 2021
+DT Article
+PD DEC 2021
+PY 2021
+AB Extrusion-based bioprinting (EBB) is the most important printing method
+   for 3D bioprinting creating sub-stitute organs because of its
+   affordability and maneuverability. In bioinks for extrusion bioprinting,
+   cells and materials are stacked layer by layer in a spatially controlled
+   pattern to create living tissues and or-gans. Bioink in the 3D
+   bioprinting process acts as a carrier of the laden cells for printing,
+   is a mixture of cells, biomaterials, and biological active substances,
+   determines the survival rate of the cells to print, cell growth after
+   printing, the precision of the printed organs, the methods to print.
+   According to the cognitive process and design route of bioinks used for
+   extrusion-based bioprinting, the present review introduced (i) concept,
+   development, and basic composition of bioink, (ii) the basis of
+   bioink-materials selection for extrusion printing-general properties,
+   (iii) referential strategies to design bioinks, which implement the
+   extrusion printing process and (iv) new strategies to develop novel
+   bioinks. At last, the paper summarizes the current challenges and the
+   future development trend of bioinks. (c) 2021 Elsevier Ltd. All rights
+   reserved.
+ZB 25
+ZS 0
+Z8 2
+ZR 0
+TC 61
+ZA 0
+Z9 71
+DA 2021-11-12
+UT WOS:000711976600001
+ER
+
+PT J
+AU Cui, Yuecheng
+   Jin, Ronghua
+   Zhang, Yifan
+   Yu, Meirong
+   Zhou, Yang
+   Wang, Li-Qun
+TI Cellulose Nanocrystal-Enhanced Thermal-Sensitive Hydrogels of Block
+   Copolymers for 3D Bioprinting
+SO INTERNATIONAL JOURNAL OF BIOPRINTING
+VL 7
+IS 4
+BP 112
+EP 122
+AR 397
+DI 10.18063/ijb.v7i4.397
+DT Article
+PD 2021
+PY 2021
+AB The hydrogel formed by polyethylene glycol-aliphatic polyester block
+   copolymers is an ideal bioink and biomaterial ink for three-dimensional
+   (3D) bioprinting because of its unique temperature sensitivity, mild
+   gelation process, good biocompatibility, and biodegradability. However,
+   the gel forming mechanism based only on hydrophilic-hydrophobic
+   interaction renders the stability and mechanical strength of the fonned
+   hydrogels insufficient, and cannot meet the requirements of extrusion 3D
+   printing. In this study, cellulose nanocrystals (CNC), which is a kind
+   of rigid, hydrophilic, and biocompatible nanomaterial. were introduced
+   to enhance the hydrogels so as to meet the requirements of extrusion 3D
+   printing. First, a series of
+   poly(epsilon-caprolactone/lactide)-b-poly(ethylene
+   glycol)-b-poly(epsilon-caprolactone/lactide) (PCLA-PEG-PCLA) triblock
+   copolymers with different molecular weights were prepared. The
+   thermodynamic and rheological properties of CNC-enhanced hydrogels were
+   investigated. The results showed that the addition of CNC significantly
+   improved the thermal stability and mechanical properties of the
+   hydrogels. and within a certain range, the enhancement effect was
+   directly proportional to the concentration of CNC. More importantly, the
+   PCLA-PEG-PCLA hydrogels enhanced by CNC could be extruded and printed
+   through temperature regulation. The printed objects had high resolution
+   and fidelity with effectively maintained structure. Moreover, the
+   hydrogels have good biocompatibility with a high cell viability.
+   Therefore, this is a simple and effective strategy. The addition of the
+   hydrophilic rigid nanoparticles such as CNC improves the mechanical
+   properties of the soft hydrogels which made it able to meet the
+   requirements of 3D bioprinting.
+ZS 0
+Z8 1
+TC 17
+ZB 4
+ZA 0
+ZR 0
+Z9 21
+DA 2021-12-03
+UT WOS:000720772200008
+PM 34805591
+ER
+
+PT J
+AU Li, Ting
+   Hou, Juedong
+   Wang, Ling
+   Zeng, Guanjie
+   Wang, Zihan
+   Yu, Liu
+   Yang, Qiao
+   Yin, Junfeiyang
+   Long, Meng
+   Chen, Lizhi
+   Chen, Siyuan
+   Zhang, Hongwu
+   Li, Yanbing
+   Wu, Yaobin
+   Huang, Wenhua
+TI Bioprinted anisotropic scaffolds with fast stress relaxation bioink for
+   engineering 3D skeletal muscle and repairing volumetric muscle loss *
+SO ACTA BIOMATERIALIA
+VL 156
+BP 21
+EP 36
+DI 10.1016/j.actbio.2022.08.037
+EA JAN 2023
+DT Article
+PD JAN 15 2023
+PY 2023
+AB Viscoelastic hydrogels can enhance 3D cell migration and proliferation
+   due to the faster stress relaxation promoting the arrangement of the
+   cellular microenvironment. However, most synthetic photocurable
+   hydrogels used as bioink materials for 3D bioprinting are typically
+   elastic. Developing a photocurable hydrogel bioink with fast stress
+   relaxation would be beneficial for 3D bioprinting engineered 3D skeletal
+   muscles in vitro and repairing volumetric muscle loss (VML) in vivo ;
+   however, this remains an ongoing challenge. This study aims to develop
+   an interpenetrating network (IPN) hydrogel with tunable stress
+   relaxation using a combination of gelatin methacryloyl (GelMA) and
+   fibrinogen. These IPN hydrogels with faster stress relaxation showed
+   higher 3D cellular proliferation and better differentiation. A 3D
+   anisotropic biomimetic scaffold was further developed via a printing
+   gel-in-gel strategy, where the extrusion printing of cell-laden
+   viscoelastic FG hydrogel within Carbopol supported gel. The 3D
+   engineered skeletal muscle tissue was further developed via 3D aligned
+   myotube formation and contraction. Furthermore, the cellfree 3D printed
+   scaffold was implanted into a rat VML model, and both the short and
+   long-term repair results demonstrated its ability to enhance functional
+   skeletal muscle tissue regeneration. These data suggest that such
+   viscoelastic hydrogel provided a suitable 3D microenvironment for
+   enhancing 3D myogenic differentiation, and the 3D bioprinted anisotropic
+   structure provided a 3D macroenvironment for myotube organization, which
+   indicated the potential in skeletal muscle engineering and VML
+   regeneration.
+ZR 0
+Z8 7
+ZA 0
+ZB 39
+ZS 0
+TC 94
+Z9 109
+DA 2023-02-25
+UT WOS:000925188800001
+PM 36002128
+ER
+
+PT J
+AU Beheshtizadeh, Nima
+   Azami, Mahmoud
+   Abbasi, Hossein
+   Farzin, Ali
+TI Applying extrusion-based 3D printing technique accelerates fabricating
+   complex biphasic calcium phosphate-based scaffolds for bone tissue
+   regeneration
+SO JOURNAL OF ADVANCED RESEARCH
+VL 40
+BP 69
+EP 94
+DI 10.1016/j.jare.2021.12.012
+EA SEP 2022
+DT Review
+PD SEP 2022
+PY 2022
+AB Background: Tissue engineering (TE) is the main approach for stimulating
+   the body's mechanisms to regenerate damaged or diseased organs. Bone and
+   cartilage tissues due to high susceptibility to trauma, tumors, and
+   age-related disease exposures are often need for reconstruction.
+   Investigation on the devel-opment and applications of the novel
+   biomaterials and methods in bone tissue engineering (BTE) is of great
+   importance to meet emerging today's life requirements.Aim of review:
+   Biphasic calcium phosphates (BCPs) offer a chemically similar
+   biomaterial to the natural bone, which can significantly promote cell
+   proliferation and differentiation and accelerate bone forma-tion and
+   reconstruction. Recent advancements in the bone scaffold fabrication
+   have led to employing additive manufacturing (AM) methods.
+   Extrusion-based 3D printing, known also as robocasting method, is one of
+   the extensively used AM techniques in BTE applications. This review
+   discusses materials and methods utilized for BCP robocasting.Key
+   scientific concepts of review: Recent advancements and existing
+   challenges in the use of additives for bioink preparation are critically
+   discussed. Commercialization and marketing approach, post-processing
+   steps, clinical applications, in-vitro and in-vivo evaluations beside
+   the biological responses are also reviewed. Finally, possible strategies
+   and opportunities for the use of BCP toward injured bone regener-ation
+   are discussed.(c) 2022 The Authors. Published by Elsevier B.V. on behalf
+   of Cairo University. This is an open access article under the CC
+   BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+ZR 0
+ZS 0
+ZA 0
+ZB 22
+TC 57
+Z8 2
+Z9 62
+DA 2022-10-31
+UT WOS:000869804900006
+PM 36100335
+ER
+
+PT J
+AU Hu, Chen
+   Haider, Malik Salman
+   Hahn, Lukas
+   Yang, Mengshi
+   Luxenhofer, Robert
+TI Development of a 3D printable and highly stretchable ternary
+   organic-inorganic nanocomposite hydrogel
+SO JOURNAL OF MATERIALS CHEMISTRY B
+VL 9
+IS 22
+BP 4535
+EP 4545
+DI 10.1039/d1tb00484k
+EA MAY 2021
+DT Article
+PD JUN 14 2021
+PY 2021
+AB Hydrogels that can be processed with additive manufacturing techniques
+   and concomitantly possess favorable mechanical properties are
+   interesting for many advanced applications. However, the development of
+   novel ink materials with high intrinsic 3D printing performance has been
+   proven to be a major challenge. Herein, a novel 3D printable
+   organic-inorganic hybrid hydrogel is developed from three components,
+   and characterized in detail in terms of rheological property, swelling
+   behavior and composition. The nanocomposite hydrogel combines a
+   thermoresponsive hydrogel with clay LAPONITE (R) XLG and in situ
+   polymerized poly(N,N-dimethylacrylamide). Before in situ polymerization,
+   the thermogelling and shear thinning properties of the thermoresponsive
+   hydrogel provides a system well-suited for extrusion-based 3D printing.
+   After chemical curing of the 3D-printed constructs by free radical
+   polymerization, the resulting interpenetrating polymer network hydrogel
+   shows excellent mechanical strength with a high stretchability to a
+   tensile strain at break exceeding 550%. Integrating with the advanced
+   3D-printing technique, the introduced material could be interesting for
+   a wide range of applications including tissue engineering, drug
+   delivery, soft robotics and additive manufacturing in general.
+TC 18
+ZA 0
+ZR 0
+ZB 3
+ZS 0
+Z8 1
+Z9 18
+DA 2021-06-01
+UT WOS:000654369500001
+PM 34037651
+ER
+
+PT J
+AU Tian, Kevin
+   Suo, Zhigang
+   Vlassak, Joost J.
+TI Chemically Coupled Interfacial Adhesion in Multimaterial Printing of
+   Hydrogels and Elastomers
+SO ACS APPLIED MATERIALS & INTERFACES
+VL 12
+IS 27
+BP 31002
+EP 31009
+DI 10.1021/acsami.0c07468
+DT Article
+PD JUL 8 2020
+PY 2020
+AB Functional devices that use hydrogels as ionic conductors and elastomers
+   as dielectrics have the advantage of being soft, stretchable,
+   transparent, and biocompatible, making them ideal for biomedical
+   applications. These devices are typically fabricated by manual assembly.
+   Techniques for the manufacturing of soft materials have generally not
+   looked at integrating multiple dissimilar materials. Silane coupling
+   agents have recently shown promise for creating strong bonds between
+   hydrogels and elastomers but have yet to be used in the extrusion
+   printing of complex devices that integrate both hydrogels and
+   elastomers. Here, we demonstrate the viability of silane coupling agents
+   in a system with the rheology and functional composition necessary for
+   three-dimensional (3D) extrusion printing of hydrogel-elastomer
+   materials, specifically polyacrylamide (PAAm) hydrogel and
+   poly(dimethylsiloxane) (PDMS) hydrophobic elastomer. By introducing a
+   charge-neutral surfactant in the PDMS and adjusting silane
+   concentrations in the PAAm, cast material samples demonstrate strong
+   adhesion. We were also able to achieve an interfacial toughness of up to
+   Gamma = 193 +/- 6.3 J/m(2) for a fully extrusion printed PAAm
+   hydrogel-on-PDMS bilayer. This result demonstrates that an integration
+   strategy based on silane coupling agents makes it possible for extrusion
+   printing of a wide variety of hydrogel and silicone elastomers.
+ZR 0
+ZB 4
+Z8 2
+ZA 0
+ZS 0
+TC 30
+Z9 32
+DA 2020-07-08
+UT WOS:000550633400102
+PM 32536152
+ER
+
+PT J
+AU Kumar, Anuj
+   Matari, Ibrahim Abdullah I.
+   Han, Sung Soo
+TI 3D printable carboxylated cellulose nanocrystal-reinforced hydrogel inks
+   for tissue engineering
+SO BIOFABRICATION
+VL 12
+IS 2
+AR 025029
+DI 10.1088/1758-5090/ab736e
+DT Article
+PD APR 2020
+PY 2020
+AB To achieve a three-dimensional (3D) microenvironment for complex tissue
+   regeneration is a great challenge when developing biomaterials as
+   artificial extracellular matrix (ECM) with properties similar to that of
+   native tissue. Polysaccharide-based hydrogel shows great potential as
+   ECM in the regeneration of damaged tissues or reconstruction of organs,
+   demonstrating properties similar to those of native ECM. Extrusion 3D
+   printing of cell-free or cell-loaded hydrogel ink has led to a more
+   sophisticated fabrication of the desired compositions and architectures
+   for tissue engineering applications. The development of stable cell-free
+   and cell-loaded hydrogel inks with optimal physicochemical properties
+   and biocompatibility is also a major concern in direct-write
+   extrusion-based 3D printing. In this study, carboxylated cellulose
+   nanocrystals (cCNCs) were prepared using ammonium persulfate, where
+   transmission electron microscopy, Fourier-transform infrared
+   spectroscopy, and x-ray diffraction analyses confirmed their successful
+   preparation. Further, the effect of cCNCs (-COOH) and/or xanthan gum
+   (XG) (-COOH) was evaluated on the rheological behavior of the sodium
+   alginate (SA) hydrogel matrix. The incorporation of cCNCs and XG
+   manipulated the flow and shear-thinning behavior of the hydrogel inks,
+   thereby improving the printing ability. The results showed good
+   rheological properties, post-printing fidelity, and dynamic mechanical
+   properties under compression of the developed hydrogel inks.
+   Furthermore, good viability of the human skin fibroblast (CCD-986Sk)
+   cells on bulk hydrogels (hydrogel inks) was observed, as demonstrated by
+   both qualitative and quantitative cell analyses. The use of cCNCs and XG
+   in SA hydrogel inks provides a primary insight for further improvement
+   in designing 3D bioprintable hydrogel inks.
+TC 60
+ZA 0
+ZB 25
+ZS 0
+ZR 0
+Z8 0
+Z9 65
+DA 2020-04-06
+UT WOS:000521479200001
+PM 32029691
+ER
+
+PT J
+AU Heichel, Danielle L.
+   Tumbic, Julia A.
+   Boch, Marisa E.
+   Ma, Anson W. K.
+   Burke, Kelly A.
+TI Silk fibroin reactive inks for 3D printing crypt-like structures
+SO BIOMEDICAL MATERIALS
+VL 15
+IS 5
+AR 055037
+DI 10.1088/1748-605X/ab99d4
+DT Article
+PD SEP 2020
+PY 2020
+AB A reactive silk fibroin ink formulation designed for extrusion
+   three-dimensional (3D) printing of protein-based hydrogels at room
+   temperature is reported. This work is motivated by the need to produce
+   protein hydrogels that can be printed into complex shapes with long-term
+   stability using extrusion 3D printing at ambient temperature without the
+   need for the addition of nanocomposites, synthetic polymers, or
+   sacrifical templates. Silk fibroin from theBombyx morisilkworm was
+   purified and synthesized into reactive inks by enzyme-catalyzed
+   dityrosine bond formation. Rheological and printing studies showed that
+   tailoring the peroxide concentration in the reactive ink enables the
+   silk to be extruded as a filament and printed into hydrogel constructs,
+   supporting successive printed layers without flow of the construct or
+   loss of desired geometry. To enable success of longer-termin
+   vitrostudies, 3D printed silk hydrogels were found to display excellent
+   shape retention over time, as evidenced by no change in construct
+   dimensions or topography when maintained for nine weeks in culture
+   medium. Caco-2 (an intestinal epithelial cell line) attachment,
+   proliferation, and tight junction formation on the printed constructs
+   was not found to be affected by the geometry of the constructs tested.
+   Intestinal myofibroblasts encapsulated within reactive silk inks were
+   found to survive shearing during printing and proliferate within the
+   hydrogel constructs. The work here thus provides a suitable route for
+   extrusion 3D printing of protein hydrogel constructs that maintain their
+   shape during printing and culture, and is expected to enable longer-term
+   cellular studies of hydrogel constructs that require complex geometries
+   and/or varying spatial distributions of cells on demand via digital
+   printing.
+ZB 6
+Z8 2
+ZS 0
+TC 14
+ZR 0
+ZA 0
+Z9 14
+DA 2020-10-01
+UT WOS:000570698900001
+PM 32924975
+ER
+
+PT J
+AU Zhuang, Pei
+   Greenberg, Zachary
+   He, Mei
+TI Biologically Enhanced Starch Bio-Ink for Promoting 3D Cell Growth
+SO ADVANCED MATERIALS TECHNOLOGIES
+VL 6
+IS 12
+AR 2100551
+DI 10.1002/admt.202100551
+EA AUG 2021
+DT Article
+PD DEC 2021
+PY 2021
+AB The excellent rheological property has legitimated the suitability of
+   starch hydrogel for extrusion-based 3D printing. However, the inability
+   to promote cell attachment and migration has precluded the non-modified
+   starch hydrogel from direct applications in the biomedical field.
+   Herein, a novel 3D printable nanocomposite starch hydrogel is developed
+   with highly enhanced biocompatibility for promoting 3D cell growth, by
+   formulating with gelatin nanoparticles and collagen. The rheological
+   evaluation reveals the shear-thinning and thixotropic properties of the
+   starch-based hydrogel, as well as the combinatorial effect of collagen
+   and gelatin nanoparticles on maintaining printability and 3D shape
+   fidelity. The homogeneous microporous structure with abundant collagen
+   fibers and gelatin nanoparticles interlace and supplies rich attachment
+   sites for cell growth. Corroborated by the cell metabolic activity
+   study, the multiplied proliferation rate of cells on the 3D printed
+   nanocomposite starch hydrogel scaffold confirms the remarkable
+   enhancement of biological function of the developed starch hydrogel.
+   Hence, the developed nanocomposite starch hydrogel serves as a highly
+   desirable bio-ink for advancing 3D tissue engineering.
+TC 36
+ZB 20
+Z8 0
+ZR 0
+ZS 0
+ZA 0
+Z9 37
+DA 2021-08-16
+UT WOS:000682726500001
+PM 34926789
+ER
+
+PT J
+AU Maher, Malachy
+   Glattauer, Veronica
+   Onofrillo, Carmine
+   Duchi, Serena
+   Yue, Zhilian
+   Hughes, Timothy C.
+   Ramshaw, John A. M.
+   Wallace, Gordon G.
+TI Suitability of Marine- and Porcine-Derived Collagen Type I Hydrogels for
+   Bioprinting and Tissue Engineering Scaffolds
+SO MARINE DRUGS
+VL 20
+IS 6
+AR 366
+DI 10.3390/md20060366
+DT Article
+PD JUN 2022
+PY 2022
+AB Collagens from a wide array of animals have been explored for use in
+   tissue engineering in an effort to replicate the native extracellular
+   environment of the body. Marine-derived biomaterials offer promise over
+   their conventional mammalian counterparts due to lower risk of disease
+   transfer as well as being compatible with more religious and ethical
+   groups within society. Here, collagen type I derived from a marine
+   source (Macruronus novaezelandiae, Blue Grenadier) is compared with the
+   more established porcine collagen type I and its potential in tissue
+   engineering examined. Both collagens were methacrylated, to allow for UV
+   crosslinking during extrusion 3D printing. The materials were shown to
+   be highly cytocompatible with L929 fibroblasts. The mechanical
+   properties of the marine-derived collagen were generally lower than
+   those of the porcine-derived collagen; however, the Young's modulus for
+   both collagens was shown to be tunable over a wide range. The
+   marine-derived collagen was seen to be a potential biomaterial in tissue
+   engineering; however, this may be limited due to its lower thermal
+   stability at which point it degrades to gelatin.
+TC 28
+ZR 0
+ZA 0
+ZB 8
+Z8 0
+ZS 0
+Z9 29
+DA 2022-07-06
+UT WOS:000817456700001
+PM 35736169
+ER
+
+EF

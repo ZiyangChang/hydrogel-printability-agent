@@ -1,0 +1,54 @@
+{
+  "latex-workshop.latex.tools": [
+    {
+      "name": "xelatex-thesis",
+      "command": "C:/Users/常梓洋/AppData/Local/Programs/MiKTeX/miktex/bin/x64/xelatex.exe",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "bibtex-main",
+      "command": "C:/Users/常梓洋/AppData/Local/Programs/MiKTeX/miktex/bin/x64/bibtex.exe",
+      "args": [
+        "thuthesis-example"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "thesis: xelatex -> bibtex main -> xelatex -> xelatex",
+      "tools": [
+        "xelatex-thesis",
+        "bibtex-main",
+        "xelatex-thesis",
+        "xelatex-thesis"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.build.enableMagicComments": true,
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.autoBuild.interval": 1000,
+  "latex-workshop.latex.search.rootFiles.include": [
+    "thuthesis-example.tex"
+  ],
+  "latex-workshop.latex.outDir": "%DIR%",
+  "latex-workshop.latex.autoClean.run": "never",
+  "latex-workshop.latex.clean.method": "glob",
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.tab.editorGroup": "right",
+  "latex-workshop.view.pdf.tab.useNewGroup": true,
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "[latex]": {
+    "editor.wordWrap": "on",
+    "editor.wrappingIndent": "same"
+  },
+  "workbench.editorAssociations": {
+    "*.pdf": "latex-workshop-pdf-hook"
+  }
+}

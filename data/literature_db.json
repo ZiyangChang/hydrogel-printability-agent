@@ -1,0 +1,54 @@
+[
+  {
+    "id": "LIT-001",
+    "material_name": "PVA/Gelatin",
+    "hydrogel_category": "Physical blend",
+    "viscosity_range_pa_s": "200-1200",
+    "rheology_pattern": "shear-thinning, elastic-dominant",
+    "nozzle_diameter_mm": 0.41,
+    "pressure_range_kpa": "70-140",
+    "printing_speed_range_mm_s": "6-14",
+    "failure_mode": "filament spreading",
+    "summary": "Moderate viscosity and strong elasticity improve line retention.",
+    "evidence_level": "literature prior"
+  },
+  {
+    "id": "LIT-002",
+    "material_name": "Alginate/Gelatin",
+    "hydrogel_category": "Ionic-thermal hybrid",
+    "viscosity_range_pa_s": "500-3000",
+    "rheology_pattern": "shear-thinning, fast recovery",
+    "nozzle_diameter_mm": 0.25,
+    "pressure_range_kpa": "90-180",
+    "printing_speed_range_mm_s": "4-12",
+    "failure_mode": "under-extrusion",
+    "summary": "Higher K with recovery above 70% supports grid fidelity.",
+    "evidence_level": "literature prior"
+  },
+  {
+    "id": "LIT-003",
+    "material_name": "GelMA",
+    "hydrogel_category": "Photo-crosslinkable",
+    "viscosity_range_pa_s": "80-450",
+    "rheology_pattern": "weak gel before curing",
+    "nozzle_diameter_mm": 0.33,
+    "pressure_range_kpa": "40-90",
+    "printing_speed_range_mm_s": "8-18",
+    "failure_mode": "collapse after deposition",
+    "summary": "Low pre-gel elasticity often requires colder storage or additives.",
+    "evidence_level": "literature prior"
+  },
+  {
+    "id": "LIT-004",
+    "material_name": "SA-Gel",
+    "hydrogel_category": "Composite hydrogel",
+    "viscosity_range_pa_s": "800-4000",
+    "rheology_pattern": "high consistency, recovery-sensitive",
+    "nozzle_diameter_mm": 0.41,
+    "pressure_range_kpa": "100-220",
+    "printing_speed_range_mm_s": "3-10",
+    "failure_mode": "nozzle clogging",
+    "summary": "High solids and rapid ionic interactions raise clogging risk.",
+    "evidence_level": "literature prior"
+  }
+]

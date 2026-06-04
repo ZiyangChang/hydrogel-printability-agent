@@ -1,0 +1,42 @@
+case_id,target_description,material_name,formulation,observation,label_summary,recommended_action,pressure_kpa,speed_mm_s,record_source,case_name,material_components,material_ratio,preparation_method,detail_record
+CASE-001,3-layer lattice scaffold,Alginate/Gelatin,3% alginate + 7% gelatin,"continuous single lines, slight corner broadening",good around mid pressure,Refine around 120 kPa and 8 mm/s with local scans,120.0,8.0,seed,,,,,
+CASE-002,fine filament corners,GelMA,8% GelMA,filaments spread before curing,collapse at low viscosity,Strengthen pre-gel support before expanding parameter scans,60.0,12.0,seed,,,,,
+CASE-003,bulk fill block,PVA/Gelatin,8% PVA + 1% gelatin,extrusion is stable but recovery is slow,"pass gate tests, recovery limited","Measure recovery first, then densify near the current printable region",100.0,9.0,seed,,,,,
+,,,,"该样品在 0.2 MPa 首次出现连续且较均匀的出丝状态，说明其已具备进入单道沉积测试的基础可挤出性。0.1-0.1 MPa 仍处于滴状或拖尾过渡状态，压力不足以稳定形成连续丝状出料；0.3 MPa 已进入过量出料区，后续单道实验中容易出现线条偏粗、局部堆积或铺展。 | 当前数据中存在多个气压下的较优打印速度窗口，其中 0.4 MPa 下窗口最宽，较优速度范围约为 17-20 mm/s。
+
+当前重点风险：可继续参数优化, 恢复不足。","该样品在 0.2 MPa 首次出现连续且较均匀的出丝状态，说明其已具备进入单道沉积测试的基础可挤出性。0.1-0.1 MPa 仍处于滴状或拖尾过渡状态，压力不足以稳定形成连续丝状出料；0.3 MPa 已进入过量出料区，后续单道实验中容易出现线条偏粗、局部堆积或铺展。 | 当前数据中存在多个气压下的较优打印速度窗口，其中 0.4 MPa 下窗口最宽，较优速度范围约为 17-20 mm/s。
+
+当前重点风险：可继续参数优化, 恢复不足。","建议以 0.2 MPa 作为首轮单道沉积测试起点，并补充 0.1 MPa 和 0.3 MPa 作为相邻对照。0.1 MPa 用于判断低压边界是否仍存在欠挤出，0.3 MPa 用于观察是否开始出现过量沉积。 | 建议优先固定气压 0.4 MPa，速度范围设为 17-20 mm/s，并在该窗口内进行稍复杂结构验证。
+
+优先沿当前可打印区做局部参数加密，而不是重新做大范围摸底。",,,user,测试硅胶,硅胶,,,"【针尖出丝初筛】
+- 该样品在 0.2 MPa 首次出现连续且较均匀的出丝状态，说明其已具备进入单道沉积测试的基础可挤出性。0.1-0.1 MPa 仍处于滴状或拖尾过渡状态，压力不足以稳定形成连续丝状出料；0.3 MPa 已进入过量出料区，后续单道实验中容易出现线条偏粗、局部堆积或铺展。
+- 综合判断：当前可用出丝窗口约为 0.2-0.2 MPa，其中 0.2 MPa 更适合作为首轮单道沉积测试的起始压力。
+- 建议以 0.2 MPa 作为首轮单道沉积测试起点，并补充 0.1 MPa 和 0.3 MPa 作为相邻对照。0.1 MPa 用于判断低压边界是否仍存在欠挤出，0.3 MPa 用于观察是否开始出现过量沉积。
+- 暂不建议从 0.3 MPa 及以上压力开始单道测试，因为该区间已表现出明显过量出料趋势，容易将材料本身的沉积保持问题与参数过量问题混淆。
+
+【单道标签窗口】
+- 当前数据中存在多个气压下的较优打印速度窗口，其中 0.4 MPa 下窗口最宽，较优速度范围约为 17-20 mm/s。
+- 以窗口宽度衡量，该气压下的速度容忍度最高，窗口宽度约为 3 mm/s，中心速度约为 18.5 mm/s，说明该气压下挤出量与平台运动速度的匹配范围更宽。
+- 其左边界外主要标签为 2（偏粗/局部堆积），右边界外主要标签为 2（偏粗/局部堆积）；窗口两侧主要都表现为 2（偏粗/局部堆积），说明该气压下窗口外侧整体更容易偏离稳定成形区。
+- 建议优先固定气压 0.4 MPa，速度范围设为 17-20 mm/s，并在该窗口内进行稍复杂结构验证。
+- 优先验证速度可选 17、20 mm/s；若时间有限，优先选择中心速度 18.5 mm/s 附近。
+
+【流变参数摘要】
+η(1 s^-1): 499.8 Pa·s
+n: 0.175
+G': 20258.0 Pa
+G"": 3732.8 Pa
+恢复率: 27.4%
+- 流变数据已经足够支持打印导向的材料状态判断。
+- 当前重点风险：可继续参数优化, 恢复不足。
+- 优先沿当前可打印区做局部参数加密，而不是重新做大范围摸底。
+- 建议补做触变恢复优化，或延长沉积后驻留时间再比较线条稳定性。"
+,伤口贴片或止血敷料,,,当前重点风险：支撑不足。,当前重点风险：支撑不足。,先补强形状保持，再做打印参数优化，例如提高固含、降低测试温度或增加弱交联支撑。,,,user,PVA8_Gel1_2026-04-29,PVA/Gelatin,,,"【流变参数摘要】
+η(1 s^-1): 2.0 Pa·s
+n: 0.946
+G': 2.4 Pa
+G"": 13.3 Pa
+恢复率: 100.8%
+- 流变数据已经足够支持打印导向的材料状态判断。
+- 当前重点风险：支撑不足。
+- 先补强形状保持，再做打印参数优化，例如提高固含、降低测试温度或增加弱交联支撑。"
